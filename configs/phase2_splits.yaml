@@ -1,0 +1,21 @@
+holdout_fraction: 0.10
+holdout_seed: 2026
+cv_n_splits: 5
+cv_shuffle: true
+cv_seed: 42
+pilot_fold: 0
+id_col: id
+target_col: Heart Disease
+target_mapping:
+  Absence: 0
+  Presence: 1
+raw_train_path: data/raw/train.csv
+raw_test_path: data/raw/test.csv
+expected_train_sha256: B462C43A8DFE19A8A6966038F590D8E15A9ABED5FC9479F3AE5D99077B9855DC
+expected_test_sha256: 6A43F65F769C78A381DCC942DCC6BDB68174D7B689BF1C5476218691431E7510
+development_parquet: data/processed/development.parquet
+restricted_holdout_parquet: data/restricted/holdout.parquet
+restricted_holdout_ids_parquet: data/restricted/holdout_ids.parquet
+restricted_holdout_manifest: data/restricted/holdout_manifest.json
+dev_folds_parquet: outputs/splits/dev_folds.parquet
+split_manifest_json: outputs/splits/split_manifest.json

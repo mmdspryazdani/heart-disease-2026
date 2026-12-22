@@ -1,0 +1,47 @@
+# Phase 8 Stage 8A Five-Fold Confirmation — Trial 4 EXPLORATORY ONLY (DEC-020)
+# Frozen strictly by inner_val ROC-AUC (0.95514821, +0.00004549 vs default t0=0.95510272).
+# Exploratory only — never auto-promoted over Trial 5 primary.
+run_id: phase8a_catboost_confirm_t4_exploratory_001
+kernel_slug: hd2026-phase8a-cb-confirm-t4
+title: hd2026-phase8a-cb-confirm-t4
+job_type: catboost_f05_confirm
+role: exploratory
+source_trial_number: 4
+source_run_id: phase8a_catboost_tune_b1_002
+oof_filename: oof_5fold_phase8a_cb_t4_exploratory.parquet
+results_filename: phase8a_catboost_confirm_t4_exploratory_results.json
+
+# Final confirmation slot 2 of 2 (exact external deadline enforcement)
+timeout_seconds: 3000
+soft_cutoff_seconds: 2700
+folds: [0, 1, 2, 3, 4]
+seed: 42
+inner_val_fraction: 0.10
+n_jobs: 4
+
+# Exact frozen effective CatBoost hyperparameters (Trial 4)
+fixed_params:
+  iterations: 4000
+  early_stopping_rounds: 75
+  loss_function: Logloss
+  eval_metric: AUC
+  thread_count: 4
+
+model_params:
+  bootstrap_type: Bernoulli
+  border_count: 254
+  depth: 5
+  l2_leaf_reg: 1.3940346079873225
+  learning_rate: 0.0460039327012576
+  random_strength: 3.4211651325607844
+  rsm: 0.6137554084460873
+  subsample: 0.9637281608315128
+
+# Unchanged F05 nested inner-OOF feature block
+f05_features:
+  f05_target_encoding:
+    enabled: true
+    smoothing: [10.0, 50.0, 200.0]
+    inner_n_splits: 5
+    include_numeric_exact: true
+    include_interactions: false

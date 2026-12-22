@@ -1,0 +1,82 @@
+# Phase 11 Final Training Configuration (DEC-028)
+# Original untuned CatBoost F05 full-data 5-fold refit (local CPU, $0).
+# Preserves original split manifest, frozen E3 recipe, and DEC-026/DEC-027 ledgers.
+schema_version: "1.0"
+run_id: phase11_final_catboost_f05_001
+decision_ref: DEC-028
+model_name: catboost_f05
+
+# Verified raw input paths and DEC-004 SHA-256 locks
+inputs:
+  train_csv: data/raw/train.csv
+  train_csv_sha256: B462C43A8DFE19A8A6966038F590D8E15A9ABED5FC9479F3AE5D99077B9855DC
+  expected_train_rows: 630000
+  test_csv: data/raw/test.csv
+  test_csv_sha256: 6A43F65F769C78A381DCC942DCC6BDB68174D7B689BF1C5476218691431E7510
+  expected_test_rows: 270000
+  sample_submission_csv: data/raw/sample_submission.csv
+  sample_submission_sha256: FEB4ECCCD93594FA65459D3007E209BA80E26D555C83B245841AE3204EE61384
+
+# Columns & explicit binary target mapping (matches DEC-008)
+id_col: id
+target_col: Heart Disease
+target_map:
+  Absence: 0
+  Presence: 1
+positive_class_label: Presence
+positive_class_index: 1
+
+# Recreated 5-fold refit policy on all 630,000 labeled rows (NO tuning, NO new independent score)
+cv:
+  n_splits: 5
+  shuffle: true
+  seed: 42
+  inner_val_fraction: 0.10
+  early_stopping_rounds: 50
+  n_jobs: 4
+
+# Exact Phase 5B / Phase 7 F05 feature engineering config
+f05_features:
+  f05_target_encoding:
+    enabled: true
+    smoothing: [10.0, 50.0, 200.0]
+    inner_n_splits: 5
+    include_numeric_exact: true
+    include_interactions: false
+
+# Exact untuned Phase 7 catboost_f05 hyperparameters
+catboost_params:
+  iterations: 3000
+  learning_rate: 0.05
+  depth: 6
+  l2_leaf_reg: 3.0
+  eval_metric: AUC
+  use_best_model: true
+
+# Preserved historical artifacts verified by SHA-256 (read-only)
+preserved_artifacts:
+  phase09_frozen_recipe: outputs/reports/phase09_frozen_recipe.json
+  split_manifest: outputs/splits/split_manifest.json
+  dev_folds: outputs/splits/dev_folds.parquet
+  dec026_failed_ledger: outputs/reports/phase10_holdout_eval_ledger.json
+  dec027_completed_ledger: outputs/reports/phase10_holdout_eval_retry_001_ledger.json
+  phase10_holdout_results_json: outputs/reports/phase10_holdout_results_retry_001.json
+  phase10_holdout_predictions: outputs/predictions/phase10_holdout_predictions_retry_001.parquet
+  phase3_submission_lgbm: outputs/submissions/submission.csv
+  phase3_submission_catboost: outputs/submissions/candidate_catboost_submission.csv
+
+# Output paths (atomic writes; fail-closed if already present)
+outputs:
+  final_submission_csv: outputs/submissions/final_submission.csv
+  test_predictions_parquet: outputs/predictions/test_final_catboost_f05.parquet
+  submission_audit_json: outputs/reports/phase11_submission_audit.json
+  reproducibility_manifest_json: outputs/reports/phase11_manifest.json
+
+# Governance & safety locks
+external_data_allowed: false
+synthetic_only: true
+tuning_allowed: false
+holdout_reevaluation_allowed: false
+kaggle_jobs_allowed: false
+upload_or_submit_allowed: false
+git_exe: git

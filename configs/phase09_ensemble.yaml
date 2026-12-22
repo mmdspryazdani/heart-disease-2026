@@ -1,0 +1,65 @@
+# Phase 9 Ensemble Development Config (DEC-023, Local CPU-Only, $0, 0 Kaggle jobs)
+seed: 42
+n_jobs: 4
+logit_eps: 1.0e-6
+bootstrap_resamples: 500
+bootstrap_seed: 42
+
+# Exact verified input artifacts
+split_manifest_path: outputs/splits/split_manifest.json
+dev_folds_path: outputs/splits/dev_folds.parquet
+oof_input_path: outputs/oof/oof_5fold_phase7b_all_models.parquet
+expected_split_checksum: DBCF04AEF5036E21AF6466EA11FD2BDFB32F0FFA52666EF2A96D0E48B8D71F1A
+expected_dev_folds_sha256: B840A0C316F1614167090A1B7ED09CCF03C543229862E897604924D259703D3C
+expected_oof_sha256: 8B8C5572D115DBEAD8CB583E02F3522F2A62F3772351EDAE42297C614FCBBDC7
+
+base_models:
+  - catboost_f05
+  - lgbm_f05
+  - xgb_f05
+  - enhanced_logreg_f05
+  - mlp_cpu_f05
+
+benchmark_model: catboost_f05
+secondary_ref_model: lgbm_f05
+
+subsets:
+  cb_lgbm:
+    - catboost_f05
+    - lgbm_f05
+  cb_lgbm_lr:
+    - catboost_f05
+    - lgbm_f05
+    - enhanced_logreg_f05
+  all_5:
+    - catboost_f05
+    - lgbm_f05
+    - xgb_f05
+    - enhanced_logreg_f05
+    - mlp_cpu_f05
+
+# Bounded anchor regularization grid toward catboost_f05 (per docs/phase09-plan.md)
+anchor_lambdas: [0.0, 0.001, 0.01]
+
+# Fixed E3 per-fold percentile-rank anchor weights (AUROC-only)
+e3_cb_weights: [0.6, 0.7, 0.8, 0.9]
+
+# Optional E4 regularized logistic stacker C values (run only if E1/E2 show headroom)
+e4_c_values: [0.01, 0.1, 1.0]
+
+# Promotion thresholds vs single untuned catboost_f05 (nested-weight meta-CV OOF)
+promotion:
+  disc_min_delta_auc: 1.0e-5
+  disc_max_delta_ll: 2.0e-4
+  disc_max_abs_calib_diff: 5.0e-3
+  calib_min_ci95_low: -1.0e-5
+  calib_max_delta_ll: -1.0e-4
+  calib_max_delta_brier: -5.0e-5
+  parsimony_tie_auc: 5.0e-6
+
+# Outputs
+outputs:
+  oof_parquet: outputs/oof/oof_5fold_phase9_ensembles.parquet
+  summary_json: outputs/reports/phase09_summary.json
+  results_md: outputs/reports/phase09_results.md
+  candidate_recipe_json: outputs/reports/phase09_candidate_recipe.json

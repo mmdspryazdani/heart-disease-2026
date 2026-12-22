@@ -1,0 +1,10 @@
+run_id: phase0_local_smoke
+seed: 2026
+n_rows: 200
+n_jobs: 4
+models:
+  - logistic_regression
+  - lightgbm
+  - xgboost
+  - catboost
+log_to_experiments_csv: false

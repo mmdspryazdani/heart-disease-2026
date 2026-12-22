@@ -1,0 +1,69 @@
+# Phase 5 Kaggle CPU Pilot-Fold (fold=0) Ablation Config (DEC-012, DEC-013)
+run_id: phase5_pilot_fold0_001
+kernel_slug: hd2026-phase5-pilot-fold0
+title: hd2026-phase5-pilot-fold0
+timeout_seconds: 3600
+pilot_fold: 0
+seed: 42
+inner_val_fraction: 0.10
+early_stopping_rounds: 50
+n_jobs: 4
+bootstrap_resamples: 500
+model_family: lgbm
+# Exact unchanged Phase 3 primary baseline LightGBM params (configs/baseline_lgbm.yaml)
+lgbm_params:
+  n_estimators: 3000
+  learning_rate: 0.03
+  num_leaves: 31
+  subsample: 0.8
+  subsample_freq: 1
+  colsample_bytree: 0.8
+  min_child_samples: 20
+
+# Same-run raw control + F01-F07 individually (synthetic-only; zero F08/external inputs)
+arms:
+  - name: raw_control
+    features: {}
+  - name: f01_clinical
+    features:
+      f01_clinical:
+        enabled: true
+  - name: f02_exact_values
+    features:
+      f02_exact_values:
+        enabled: true
+        include_cat_copies: true
+        indicator_top_k: 3
+        indicator_min_count: 2
+  - name: f03_bins
+    features:
+      f03_bins:
+        enabled: true
+        quantile_cols: [BP, Cholesterol, Max HR]
+        n_quantiles: 10
+  - name: f04_interactions
+    features:
+      f04_interactions:
+        enabled: true
+        include_three_way: true
+        three_way_seed_cols: [Thallium, Chest pain type, Number of vessels fluro, Exercise angina]
+  - name: f05_target_encoding
+    features:
+      f05_target_encoding:
+        enabled: true
+        smoothing: [10.0, 50.0, 200.0]
+        inner_n_splits: 5
+        include_numeric_exact: true
+        include_interactions: false
+  - name: f06_conditional_stats
+    features:
+      f06_conditional_stats:
+        enabled: true
+        targets: [BP, Cholesterol, Max HR, ST depression]
+  - name: f07_likelihood_ratios
+    features:
+      f07_likelihood_ratios:
+        enabled: true
+        smoothing: [10.0]
+        inner_n_splits: 5
+        include_numeric_exact: false

@@ -1,0 +1,47 @@
+# Phase 8 Stage 8A Five-Fold Confirmation — Trial 5 PRIMARY (DEC-020)
+# Frozen strictly by inner_val ROC-AUC (0.95516100, +0.00005828 vs default t0=0.95510272).
+# Primary tuning-independent paired comparison vs Phase 7 catboost_f05 on OUTER FOLD 0 ONLY.
+run_id: phase8a_catboost_confirm_t5_primary_001
+kernel_slug: hd2026-phase8a-cb-confirm-t5
+title: hd2026-phase8a-cb-confirm-t5
+job_type: catboost_f05_confirm
+role: primary
+source_trial_number: 5
+source_run_id: phase8a_catboost_tune_b1_002
+oof_filename: oof_5fold_phase8a_cb_t5_primary.parquet
+results_filename: phase8a_catboost_confirm_t5_primary_results.json
+
+# Final confirmation slot 1 of 2 (exact external deadline enforcement)
+timeout_seconds: 3000
+soft_cutoff_seconds: 2700
+folds: [0, 1, 2, 3, 4]
+seed: 42
+inner_val_fraction: 0.10
+n_jobs: 4
+
+# Exact frozen effective CatBoost hyperparameters (Trial 5)
+fixed_params:
+  iterations: 4000
+  early_stopping_rounds: 75
+  loss_function: Logloss
+  eval_metric: AUC
+  thread_count: 4
+
+model_params:
+  bootstrap_type: Bernoulli
+  border_count: 254
+  depth: 4
+  l2_leaf_reg: 4.855760824918511
+  learning_rate: 0.047302703535145936
+  random_strength: 1.6909688751613472
+  rsm: 0.6140390480857649
+  subsample: 0.9905875140887894
+
+# Unchanged F05 nested inner-OOF feature block
+f05_features:
+  f05_target_encoding:
+    enabled: true
+    smoothing: [10.0, 50.0, 200.0]
+    inner_n_splits: 5
+    include_numeric_exact: true
+    include_interactions: false

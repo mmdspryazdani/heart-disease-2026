@@ -1,0 +1,59 @@
+# Phase 5B Kaggle CPU Five-Fold Confirmation CV Config (DEC-012, DEC-014)
+run_id: phase5b_5fold_cv_001
+kernel_slug: hd2026-phase5b-5fold-cv
+title: hd2026-phase5b-5fold-cv
+timeout_seconds: 3600
+folds: [0, 1, 2, 3, 4]
+unscreened_folds: [1, 2, 3, 4]
+seed: 42
+inner_val_fraction: 0.10
+early_stopping_rounds: 50
+n_jobs: 4
+bootstrap_resamples: 200
+model_family: lgbm
+# Exact unchanged Phase 3 primary baseline LightGBM params (configs/baseline_lgbm.yaml)
+lgbm_params:
+  n_estimators: 3000
+  learning_rate: 0.03
+  num_leaves: 31
+  subsample: 0.8
+  subsample_freq: 1
+  colsample_bytree: 0.8
+  min_child_samples: 20
+
+# Same-run matched control + pilot-selected singles (F05, F02) + combined (F05+F02)
+arms:
+  - name: raw_control
+    expected_prefixes: []
+    features: {}
+  - name: f05_target_encoding
+    expected_prefixes: [f05_]
+    features:
+      f05_target_encoding:
+        enabled: true
+        smoothing: [10.0, 50.0, 200.0]
+        inner_n_splits: 5
+        include_numeric_exact: true
+        include_interactions: false
+  - name: f02_exact_values
+    expected_prefixes: [f02_]
+    features:
+      f02_exact_values:
+        enabled: true
+        include_cat_copies: true
+        indicator_top_k: 3
+        indicator_min_count: 2
+  - name: f05_plus_f02
+    expected_prefixes: [f02_, f05_]
+    features:
+      f02_exact_values:
+        enabled: true
+        include_cat_copies: true
+        indicator_top_k: 3
+        indicator_min_count: 2
+      f05_target_encoding:
+        enabled: true
+        smoothing: [10.0, 50.0, 200.0]
+        inner_n_splits: 5
+        include_numeric_exact: true
+        include_interactions: false

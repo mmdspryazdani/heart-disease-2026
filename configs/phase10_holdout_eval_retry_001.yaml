@@ -1,0 +1,66 @@
+# Phase 10B One Corrected Retry Config (DEC-027, preserves DEC-026 failure ledger)
+# NOTE: Real execution requires explicit owner DEC-027 authorization via
+# --unlock-holdout-once and --authorization-file <outside-tree-path>.
+schema_version: "1.0"
+run_id: phase10_holdout_eval_retry_001
+frozen_recipe_path: outputs/reports/phase09_frozen_recipe.json
+
+# Frozen data & split paths
+split_manifest_path: outputs/splits/split_manifest.json
+dev_folds_path: outputs/splits/dev_folds.parquet
+development_parquet_path: data/processed/development.parquet
+dev_reference_oof_path: outputs/oof/oof_5fold_phase7b_all_models.parquet
+holdout_parquet_path: data/restricted/holdout.parquet
+holdout_manifest_path: data/restricted/holdout_manifest.json
+
+# Preserved original DEC-026 failed pre-training feature-only attempt (fail-closed validation)
+prior_failed_attempt:
+  ledger_path: outputs/reports/phase10_holdout_eval_ledger.json
+  expected_sha256: 3FCA0E2F28551BB16514E6C68369D047860099328515344EBDF04CF17FD61279
+  expected_status: FAILED_AFTER_ACCESS
+  expected_decision_ref: DEC-026
+  expected_error_type: KeyError
+  expected_error: "'fold'"
+
+# Columns & target mapping (exact Phase 2 DEC-008)
+id_col: id
+fold_col: fold
+target_col: Heart Disease
+target_map:
+  Absence: 0
+  Presence: 1
+
+# Guardrails & execution parameters (exact DEC-024 & local AGENTS.md cap)
+folds: [0, 1, 2, 3, 4]
+seed: 42
+inner_val_fraction: 0.10
+early_stopping_rounds: 50
+n_jobs: 4
+bootstrap_resamples: 500
+bootstrap_seed: 42
+strict_versions: false
+# M-02 version drift disclosure (remote Kaggle Phase 5B/7 -> local .venv):
+#   Participating models ONLY: catboost_f05, lgbm_f05, enhanced_logreg_f05 (xgboost NOT used).
+#   - Exact match: catboost 1.2.10 == 1.2.10
+#   - Minor/major drift (disclosed in output JSON & --verify-only):
+#       lightgbm 4.7.0 vs 4.6.0 | scikit-learn 1.10.0 vs 1.6.1
+#       numpy 2.5.5 vs 2.1.3 | pandas 3.1.2 vs 2.3.3 | pyarrow 26.0.1 vs 23.0.1 | psutil 7.2.2 vs 5.9.5
+#       xgboost MISSING locally vs 3.4.1 remote (NOT a participating model in frozen E3)
+require_clean_git: true
+git_exe: git
+
+# Separate continuation lock & ledger (original DEC-026 ledger untouched!)
+lock_path: outputs/logs/phase10_holdout_eval_retry_001.lock
+ledger_path: outputs/reports/phase10_holdout_eval_retry_001_ledger.json
+
+# Separate one-time output artifacts (overwrite strictly forbidden)
+outputs:
+  predictions_parquet: outputs/predictions/phase10_holdout_predictions_retry_001.parquet
+  report_json: outputs/reports/phase10_holdout_results_retry_001.json
+  report_md: outputs/reports/phase10_holdout_results_retry_001.md
+
+# Explicit Phase 10B prohibitions
+external_data_allowed: false
+synthetic_only: true
+test_data_allowed: false
+submission_allowed: false

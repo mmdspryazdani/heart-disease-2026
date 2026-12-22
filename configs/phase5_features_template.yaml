@@ -1,0 +1,57 @@
+# Phase 5 Synthetic-Only Feature Engineering Template Config (DEC-012)
+# All ablation switches default to false so baseline behavior is unchanged.
+# Enable one block at a time for controlled pilot-fold (fold=0) ablation screening.
+# Note: Phase 4B, F08 source features, and external-dependent Phase 6 steps are
+# removed from the active path per DEC-012. Do NOT add external_data / f08 keys.
+
+features:
+  f01_clinical:
+    enabled: false
+
+  f02_exact_values:
+    enabled: false
+    include_cat_copies: true
+    indicator_top_k: 3
+    indicator_min_count: 2
+
+  f03_bins:
+    enabled: false
+    quantile_cols:
+      - BP
+      - Cholesterol
+      - Max HR
+    n_quantiles: 10
+
+  f04_interactions:
+    enabled: false
+    include_three_way: true
+    three_way_seed_cols:
+      - Thallium
+      - Chest pain type
+      - Number of vessels fluro
+      - Exercise angina
+
+  f05_target_encoding:
+    enabled: false
+    smoothing:
+      - 10.0
+      - 50.0
+      - 200.0
+    inner_n_splits: 5
+    include_numeric_exact: true
+    include_interactions: false
+
+  f06_conditional_stats:
+    enabled: false
+    targets:
+      - BP
+      - Cholesterol
+      - Max HR
+      - ST depression
+
+  f07_likelihood_ratios:
+    enabled: false
+    smoothing:
+      - 10.0
+    inner_n_splits: 5
+    include_numeric_exact: false

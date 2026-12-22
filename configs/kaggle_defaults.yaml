@@ -1,0 +1,11 @@
+kaggle_username: YOUR_KAGGLE_USERNAME
+competition_slug: playground-series-s6e2
+kernel_slug_prefix: hd2026-
+is_private: true
+enable_gpu: false
+enable_tpu: false
+enable_internet: false
+default_timeout_seconds: 300
+max_timeout_seconds: 3600
+allow_auto_retry: false
+allow_competition_submission: false

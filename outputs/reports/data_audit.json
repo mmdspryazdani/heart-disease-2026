@@ -1,0 +1,520 @@
+{
+  "completed_at": "2026-12-17T15:26:31+00:00",
+  "config_sha256": "851154E73FAD9B25BACE5834CA2DE7A25BCC4F609807B8D830021D32D784E836",
+  "duplicate_profile_summary": {
+    "test_duplicate_rows": 0,
+    "test_rows_in_train_overlap": 0,
+    "test_total_rows": 270000,
+    "test_unique_profiles": 270000,
+    "train_duplicate_rows": 0,
+    "train_rows_in_test_overlap": 0,
+    "train_test_overlapping_unique_profiles": 0,
+    "train_total_rows": 630000,
+    "train_unique_profiles": 630000
+  },
+  "feature_audit": {
+    "Age": {
+      "id_spearman_corr_train": 0.001135,
+      "is_constant": false,
+      "is_integer_valued": true,
+      "ks_pvalue": 0.339312,
+      "ks_stat_train_vs_test": 0.002162,
+      "quantiles": {
+        "0.0": 29.0,
+        "0.01": 35.0,
+        "0.05": 41.0,
+        "0.25": 48.0,
+        "0.5": 54.0,
+        "0.75": 60.0,
+        "0.95": 67.0,
+        "0.99": 71.0,
+        "1.0": 77.0
+      },
+      "test_inf": 0,
+      "test_mean": 54.1599,
+      "test_missing": 0,
+      "test_nunique": 43,
+      "test_std": 8.2555,
+      "top5_frequent_values": {
+        "51": 37526,
+        "54": 46826,
+        "57": 32442,
+        "58": 41714,
+        "59": 31713
+      },
+      "train_inf": 0,
+      "train_mean": 54.1367,
+      "train_missing": 0,
+      "train_nunique": 42,
+      "train_std": 8.2563
+    },
+    "BP": {
+      "id_spearman_corr_train": -0.001255,
+      "is_constant": false,
+      "is_integer_valued": true,
+      "ks_pvalue": 0.256862,
+      "ks_stat_train_vs_test": 0.002328,
+      "quantiles": {
+        "0.0": 94.0,
+        "0.01": 100.0,
+        "0.05": 110.0,
+        "0.25": 120.0,
+        "0.5": 130.0,
+        "0.75": 140.0,
+        "0.95": 160.0,
+        "0.99": 178.0,
+        "1.0": 200.0
+      },
+      "test_inf": 0,
+      "test_mean": 130.5551,
+      "test_missing": 0,
+      "test_nunique": 64,
+      "test_std": 15.0079,
+      "top5_frequent_values": {
+        "110": 42639,
+        "120": 116574,
+        "130": 106259,
+        "140": 99775,
+        "150": 44272
+      },
+      "train_inf": 0,
+      "train_mean": 130.4974,
+      "train_missing": 0,
+      "train_nunique": 66,
+      "train_std": 14.9758
+    },
+    "Chest pain type": {
+      "id_spearman_corr_train": -0.000771,
+      "is_constant": false,
+      "test_inf": 0,
+      "test_missing": 0,
+      "test_nunique": 4,
+      "test_value_counts": {
+        "1": 12245,
+        "2": 32072,
+        "3": 84042,
+        "4": 141641
+      },
+      "train_inf": 0,
+      "train_missing": 0,
+      "train_nunique": 4,
+      "train_value_counts": {
+        "1": 28602,
+        "2": 74941,
+        "3": 197278,
+        "4": 329179
+      },
+      "unexpected_test_codes": [],
+      "unexpected_train_codes": []
+    },
+    "Cholesterol": {
+      "id_spearman_corr_train": -0.001475,
+      "is_constant": false,
+      "is_integer_valued": true,
+      "ks_pvalue": 0.854634,
+      "ks_stat_train_vs_test": 0.001396,
+      "quantiles": {
+        "0.0": 126.0,
+        "0.01": 177.0,
+        "0.05": 197.0,
+        "0.25": 223.0,
+        "0.5": 243.0,
+        "0.75": 269.0,
+        "0.95": 303.0,
+        "0.99": 325.0,
+        "1.0": 564.0
+      },
+      "test_inf": 0,
+      "test_mean": 245.0453,
+      "test_missing": 0,
+      "test_nunique": 145,
+      "test_std": 33.6955,
+      "top5_frequent_values": {
+        "226": 17562,
+        "234": 29562,
+        "243": 17405,
+        "254": 21887,
+        "269": 24604
+      },
+      "train_inf": 0,
+      "train_mean": 245.0118,
+      "train_missing": 0,
+      "train_nunique": 150,
+      "train_std": 33.6816
+    },
+    "EKG results": {
+      "id_spearman_corr_train": 0.002151,
+      "is_constant": false,
+      "test_inf": 0,
+      "test_missing": 0,
+      "test_nunique": 3,
+      "test_value_counts": {
+        "0": 137611,
+        "1": 585,
+        "2": 131804
+      },
+      "train_inf": 0,
+      "train_missing": 0,
+      "train_nunique": 3,
+      "train_value_counts": {
+        "0": 320116,
+        "1": 1322,
+        "2": 308562
+      },
+      "unexpected_test_codes": [],
+      "unexpected_train_codes": []
+    },
+    "Exercise angina": {
+      "id_spearman_corr_train": 0.000923,
+      "is_constant": false,
+      "test_inf": 0,
+      "test_missing": 0,
+      "test_nunique": 2,
+      "test_value_counts": {
+        "0": 195843,
+        "1": 74157
+      },
+      "train_inf": 0,
+      "train_missing": 0,
+      "train_nunique": 2,
+      "train_value_counts": {
+        "0": 457553,
+        "1": 172447
+      },
+      "unexpected_test_codes": [],
+      "unexpected_train_codes": []
+    },
+    "FBS over 120": {
+      "id_spearman_corr_train": -0.000647,
+      "is_constant": false,
+      "test_inf": 0,
+      "test_missing": 0,
+      "test_nunique": 2,
+      "test_value_counts": {
+        "0": 248386,
+        "1": 21614
+      },
+      "train_inf": 0,
+      "train_missing": 0,
+      "train_nunique": 2,
+      "train_value_counts": {
+        "0": 579608,
+        "1": 50392
+      },
+      "unexpected_test_codes": [],
+      "unexpected_train_codes": []
+    },
+    "Max HR": {
+      "id_spearman_corr_train": -0.000685,
+      "is_constant": false,
+      "is_integer_valued": true,
+      "ks_pvalue": 0.618227,
+      "ks_stat_train_vs_test": 0.001737,
+      "quantiles": {
+        "0.0": 71.0,
+        "0.01": 103.0,
+        "0.05": 114.0,
+        "0.25": 142.0,
+        "0.5": 157.0,
+        "0.75": 166.0,
+        "0.95": 179.0,
+        "0.99": 182.0,
+        "1.0": 202.0
+      },
+      "test_inf": 0,
+      "test_mean": 152.7838,
+      "test_missing": 0,
+      "test_nunique": 92,
+      "test_std": 19.1535,
+      "top5_frequent_values": {
+        "132": 19643,
+        "160": 30000,
+        "162": 36703,
+        "163": 27914,
+        "172": 26376
+      },
+      "train_inf": 0,
+      "train_mean": 152.8168,
+      "train_missing": 0,
+      "train_nunique": 93,
+      "train_std": 19.1129
+    },
+    "Number of vessels fluro": {
+      "id_spearman_corr_train": 0.000133,
+      "is_constant": false,
+      "test_inf": 0,
+      "test_missing": 0,
+      "test_nunique": 4,
+      "test_value_counts": {
+        "0": 190487,
+        "1": 46147,
+        "2": 23449,
+        "3": 9917
+      },
+      "train_inf": 0,
+      "train_missing": 0,
+      "train_nunique": 4,
+      "train_value_counts": {
+        "0": 445862,
+        "1": 106978,
+        "2": 54303,
+        "3": 22857
+      },
+      "unexpected_test_codes": [],
+      "unexpected_train_codes": []
+    },
+    "ST depression": {
+      "id_spearman_corr_train": 0.001405,
+      "is_constant": false,
+      "is_integer_valued": false,
+      "ks_pvalue": 0.16406,
+      "ks_stat_train_vs_test": 0.002571,
+      "quantiles": {
+        "0.0": 0.0,
+        "0.01": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.1,
+        "0.75": 1.4,
+        "0.95": 2.6,
+        "0.99": 3.6,
+        "1.0": 6.2
+      },
+      "test_inf": 0,
+      "test_mean": 0.7181,
+      "test_missing": 0,
+      "test_nunique": 64,
+      "test_std": 0.9474,
+      "top5_frequent_values": {
+        "0.0": 314939,
+        "1.0": 28647,
+        "1.2": 29269,
+        "1.4": 27146,
+        "1.6": 28395
+      },
+      "train_inf": 0,
+      "train_mean": 0.716,
+      "train_missing": 0,
+      "train_nunique": 66,
+      "train_std": 0.9485
+    },
+    "Sex": {
+      "id_spearman_corr_train": -0.000784,
+      "is_constant": false,
+      "test_inf": 0,
+      "test_missing": 0,
+      "test_nunique": 2,
+      "test_value_counts": {
+        "0": 76595,
+        "1": 193405
+      },
+      "train_inf": 0,
+      "train_missing": 0,
+      "train_nunique": 2,
+      "train_value_counts": {
+        "0": 179717,
+        "1": 450283
+      },
+      "unexpected_test_codes": [],
+      "unexpected_train_codes": []
+    },
+    "Slope of ST": {
+      "id_spearman_corr_train": -0.000314,
+      "is_constant": false,
+      "test_inf": 0,
+      "test_missing": 0,
+      "test_nunique": 3,
+      "test_value_counts": {
+        "1": 152720,
+        "2": 110534,
+        "3": 6746
+      },
+      "train_inf": 0,
+      "train_missing": 0,
+      "train_nunique": 3,
+      "train_value_counts": {
+        "1": 358293,
+        "2": 256215,
+        "3": 15492
+      },
+      "unexpected_test_codes": [],
+      "unexpected_train_codes": []
+    },
+    "Thallium": {
+      "id_spearman_corr_train": 0.001771,
+      "is_constant": false,
+      "test_inf": 0,
+      "test_missing": 0,
+      "test_nunique": 3,
+      "test_value_counts": {
+        "3": 159498,
+        "6": 4669,
+        "7": 105833
+      },
+      "train_inf": 0,
+      "train_missing": 0,
+      "train_nunique": 3,
+      "train_value_counts": {
+        "3": 372286,
+        "6": 10966,
+        "7": 246748
+      },
+      "unexpected_test_codes": [],
+      "unexpected_train_codes": []
+    }
+  },
+  "git_commit": "0ecc4ef",
+  "hardware": {
+    "cpu_logical_cores": 4,
+    "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python_version": "3.13.18",
+    "ram_total_gb": 31.35
+  },
+  "peak_rss_mb": 527.27,
+  "run_id": "phase1_data_audit_001",
+  "runtime_sec": 8.119,
+  "schema_summary": {
+    "sample_submission_columns": [
+      "id",
+      "Heart Disease"
+    ],
+    "sample_submission_shape": [
+      270000,
+      2
+    ],
+    "target_validation": {
+      "absence_0_count": 347546,
+      "column": "Heart Disease",
+      "mapping": "string_mapped:['Absence', 'Presence']",
+      "presence_1_count": 282454,
+      "presence_rate": 0.44834,
+      "unique_values": [
+        "Absence",
+        "Presence"
+      ]
+    },
+    "test_columns": [
+      "id",
+      "Age",
+      "Sex",
+      "Chest pain type",
+      "BP",
+      "Cholesterol",
+      "FBS over 120",
+      "EKG results",
+      "Max HR",
+      "Exercise angina",
+      "ST depression",
+      "Slope of ST",
+      "Number of vessels fluro",
+      "Thallium"
+    ],
+    "test_id_min_max": [
+      630000,
+      899999
+    ],
+    "test_id_unique": true,
+    "test_shape": [
+      270000,
+      14
+    ],
+    "test_sub_id_exact_match": true,
+    "train_columns": [
+      "id",
+      "Age",
+      "Sex",
+      "Chest pain type",
+      "BP",
+      "Cholesterol",
+      "FBS over 120",
+      "EKG results",
+      "Max HR",
+      "Exercise angina",
+      "ST depression",
+      "Slope of ST",
+      "Number of vessels fluro",
+      "Thallium",
+      "Heart Disease"
+    ],
+    "train_dtypes": {
+      "Age": "int64",
+      "BP": "int64",
+      "Chest pain type": "int64",
+      "Cholesterol": "int64",
+      "EKG results": "int64",
+      "Exercise angina": "int64",
+      "FBS over 120": "int64",
+      "Heart Disease": "object",
+      "Max HR": "int64",
+      "Number of vessels fluro": "int64",
+      "ST depression": "float64",
+      "Sex": "int64",
+      "Slope of ST": "int64",
+      "Thallium": "int64",
+      "id": "int64"
+    },
+    "train_id_min_max": [
+      0,
+      629999
+    ],
+    "train_id_unique": true,
+    "train_shape": [
+      630000,
+      15
+    ],
+    "train_test_id_overlap": 0
+  },
+  "started_at": "2026-12-17T15:26:23+00:00",
+  "top_predictor_spearman_correlations": [
+    {
+      "f1": "ST depression",
+      "f2": "Slope of ST",
+      "spearman": 0.4583
+    },
+    {
+      "f1": "Exercise angina",
+      "f2": "Thallium",
+      "spearman": 0.3568
+    },
+    {
+      "f1": "Chest pain type",
+      "f2": "Thallium",
+      "spearman": 0.3524
+    },
+    {
+      "f1": "Number of vessels fluro",
+      "f2": "Thallium",
+      "spearman": 0.3523
+    },
+    {
+      "f1": "ST depression",
+      "f2": "Thallium",
+      "spearman": 0.3173
+    },
+    {
+      "f1": "Slope of ST",
+      "f2": "Thallium",
+      "spearman": 0.3084
+    },
+    {
+      "f1": "Max HR",
+      "f2": "Thallium",
+      "spearman": -0.3064
+    },
+    {
+      "f1": "ST depression",
+      "f2": "Number of vessels fluro",
+      "spearman": 0.2979
+    },
+    {
+      "f1": "Exercise angina",
+      "f2": "Number of vessels fluro",
+      "spearman": 0.2859
+    },
+    {
+      "f1": "Exercise angina",
+      "f2": "ST depression",
+      "spearman": 0.2812
+    }
+  ]
+}

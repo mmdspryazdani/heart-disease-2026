@@ -1,0 +1,120 @@
+{
+  "bootstrap_95_ci": [
+    0.500582,
+    0.502862
+  ],
+  "bootstrap_resamples": 200,
+  "completed_at": "2026-12-17T16:41:23+00:00",
+  "config_sha256": "8AA78A6C1F953DB9582D13B203ABB1CE5857FC0507E743F17BD958FCBB44C6E9",
+  "cv_config": {
+    "n_splits": 5,
+    "random_state": 42,
+    "shuffle": true
+  },
+  "dev_ids_sha256": "AA7EF2000791E2216FF4A1CB0C913C76BF89A2571A92170473B5507B05E40B7B",
+  "feature_importance": [
+    {
+      "feature": "Cholesterol",
+      "mean_gain": 8930.87,
+      "mean_split": 1750.6
+    },
+    {
+      "feature": "Max HR",
+      "mean_gain": 7908.38,
+      "mean_split": 1545.4
+    },
+    {
+      "feature": "Age",
+      "mean_gain": 6857.76,
+      "mean_split": 1367.0
+    },
+    {
+      "feature": "BP",
+      "mean_gain": 5896.35,
+      "mean_split": 1183.6
+    },
+    {
+      "feature": "ST depression",
+      "mean_gain": 5814.41,
+      "mean_split": 1155.8
+    },
+    {
+      "feature": "Chest pain type",
+      "mean_gain": 1863.0,
+      "mean_split": 378.4
+    },
+    {
+      "feature": "Number of vessels fluro",
+      "mean_gain": 1792.42,
+      "mean_split": 357.6
+    },
+    {
+      "feature": "Slope of ST",
+      "mean_gain": 1287.46,
+      "mean_split": 264.6
+    },
+    {
+      "feature": "EKG results",
+      "mean_gain": 1201.65,
+      "mean_split": 248.4
+    },
+    {
+      "feature": "Thallium",
+      "mean_gain": 1166.46,
+      "mean_split": 238.0
+    },
+    {
+      "feature": "Exercise angina",
+      "mean_gain": 996.56,
+      "mean_split": 204.2
+    },
+    {
+      "feature": "Sex",
+      "mean_gain": 882.24,
+      "mean_split": 182.6
+    },
+    {
+      "feature": "FBS over 120",
+      "mean_gain": 622.3,
+      "mean_split": 123.8
+    }
+  ],
+  "fold_aucs": [
+    0.499579,
+    0.503331,
+    0.502827,
+    0.501734,
+    0.500885
+  ],
+  "git_commit": "0ae479a5cd6a850b50631323daee1f2c92608f20",
+  "hardware": {
+    "cpu_logical_cores": 4,
+    "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python_version": "3.13.18",
+    "ram_total_gb": 31.35
+  },
+  "mean_auc": 0.501671,
+  "package_versions": {
+    "lightgbm": "4.6.0",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1"
+  },
+  "peak_rss_mb": 650.9,
+  "pooled_oof_auc": 0.501653,
+  "run_id": "phase2_adversarial_validation_001",
+  "runtime_sec": 101.286,
+  "sample_counts": {
+    "development_rows_label_0": 567000,
+    "holdout_rows_included": 0,
+    "kaggle_test_rows_label_1": 270000,
+    "target_column_loaded": false,
+    "total_rows": 837000
+  },
+  "sd_auc": 0.001507,
+  "split_checksum": "DBCF04AEF5036E21AF6466EA11FD2BDFB32F0FFA52666EF2A96D0E48B8D71F1A",
+  "started_at": "2026-12-17T16:39:41+00:00",
+  "status": "success",
+  "test_dataset_sha256": "6A43F65F769C78A381DCC942DCC6BDB68174D7B689BF1C5476218691431E7510",
+  "train_dataset_sha256": "B462C43A8DFE19A8A6966038F590D8E15A9ABED5FC9479F3AE5D99077B9855DC"
+}

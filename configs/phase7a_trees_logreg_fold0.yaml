@@ -1,0 +1,40 @@
+# Phase 7 Stage 7A Pilot (fold=0) — CatBoost F05, XGBoost F05, Enhanced LogReg (DEC-016)
+run_id: phase7a_trees_logreg_fold0_001
+kernel_slug: hd2026-phase7a-trees-logreg-f0
+title: hd2026-phase7a-trees-logreg-f0
+job_type: trees_logreg
+timeout_seconds: 3600
+pilot_fold: 0
+seed: 42
+inner_val_fraction: 0.10
+early_stopping_rounds: 50
+n_jobs: 4
+
+# Primary Phase 5B accepted feature recipe (raw_13 + F05, 52 features)
+f05_features:
+  f05_target_encoding:
+    enabled: true
+    smoothing: [10.0, 50.0, 200.0]
+    inner_n_splits: 5
+    include_numeric_exact: true
+    include_interactions: false
+
+models:
+  catboost_f05:
+    iterations: 3000
+    learning_rate: 0.05
+    depth: 6
+    l2_leaf_reg: 3.0
+  xgb_f05:
+    n_estimators: 3000
+    learning_rate: 0.03
+    max_depth: 6
+    subsample: 0.8
+    colsample_bytree: 0.8
+    min_child_weight: 1.0
+  enhanced_logreg_f05:
+    C: 0.5
+    max_iter: 1000
+    solver: lbfgs
+    spline_n_knots: 6
+    spline_degree: 3

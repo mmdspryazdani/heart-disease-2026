@@ -1,0 +1,14 @@
+run_id: phase3_baseline_xgb
+model_family: xgb
+description: CPU histogram XGBoost baseline (13 original predictors, numeric representation)
+seed: 42
+n_jobs: 4
+inner_val_fraction: 0.10
+early_stopping_rounds: 50
+params:
+  n_estimators: 3000
+  learning_rate: 0.03
+  max_depth: 6
+  subsample: 0.8
+  colsample_bytree: 0.8
+  min_child_weight: 1.0
