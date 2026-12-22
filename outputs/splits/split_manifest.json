@@ -1,0 +1,55 @@
+{
+  "combined_split_checksum": "DBCF04AEF5036E21AF6466EA11FD2BDFB32F0FFA52666EF2A96D0E48B8D71F1A",
+  "created_at": "2026-12-17T16:38:33+00:00",
+  "cv_n_splits": 5,
+  "cv_seed": 42,
+  "cv_shuffle": true,
+  "dev_fold_summary": {
+    "0": {
+      "n_rows": 113400,
+      "presence_count": 50842,
+      "presence_rate": 0.448342
+    },
+    "1": {
+      "n_rows": 113400,
+      "presence_count": 50842,
+      "presence_rate": 0.448342
+    },
+    "2": {
+      "n_rows": 113400,
+      "presence_count": 50842,
+      "presence_rate": 0.448342
+    },
+    "3": {
+      "n_rows": 113400,
+      "presence_count": 50842,
+      "presence_rate": 0.448342
+    },
+    "4": {
+      "n_rows": 113400,
+      "presence_count": 50841,
+      "presence_rate": 0.448333
+    }
+  },
+  "dev_folds_parquet": "dev_folds.parquet",
+  "dev_folds_parquet_sha256": "B840A0C316F1614167090A1B7ED09CCF03C543229862E897604924D259703D3C",
+  "dev_ids_sha256": "AA7EF2000791E2216FF4A1CB0C913C76BF89A2571A92170473B5507B05E40B7B",
+  "dev_presence_rate": 0.44834,
+  "git_commit": "0ae479a5cd6a850b50631323daee1f2c92608f20",
+  "holdout_fraction": 0.1,
+  "holdout_ids_sha256": "7125CCEA006C10B0224CF99A179016BBF62CC14F61DA434DF8F240E930253612",
+  "holdout_seed": 2026,
+  "n_dev": 567000,
+  "n_holdout": 63000,
+  "n_total": 630000,
+  "pilot_fold": 0,
+  "python_version": "3.12.13",
+  "sklearn_version": "1.10.0",
+  "stratification_method": "ordinary_stratified",
+  "target_mapping": {
+    "Absence": 0,
+    "Presence": 1
+  },
+  "test_dataset_sha256": "6A43F65F769C78A381DCC942DCC6BDB68174D7B689BF1C5476218691431E7510",
+  "train_dataset_sha256": "B462C43A8DFE19A8A6966038F590D8E15A9ABED5FC9479F3AE5D99077B9855DC"
+}

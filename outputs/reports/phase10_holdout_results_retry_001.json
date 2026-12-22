@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "run_id": "phase10_holdout_eval_retry_001",
+  "mode": "real_holdout_once",
+  "command": "src/heart_disease_2026/phase10_holdout_eval.py --config configs/phase10_holdout_eval_retry_001.yaml --unlock-holdout-once --authorization-file <redacted-local-authorization.json>",
+  "started_at_utc": "2026-12-22T18:02:31+00:00",
+  "completed_at_utc": "2026-12-22T18:18:38+00:00",
+  "runtime_sec": 966.687,
+  "peak_rss_mb": 510.65,
+  "git_head": "0b049f651c3dcbf8347f7d855d8960af9f46cc6c",
+  "git_dirty": false,
+  "frozen_recipe_path": "outputs/reports/phase09_frozen_recipe.json",
+  "frozen_recipe_sha256": "AB74436CFD2F6E3BE8947D4DFADFF173FF90CEABBA309375F673C04C4065A721",
+  "authorization": {
+    "decision_ref": "DEC-027",
+    "approved_by": "owner",
+    "approved_at_local": "2026-12-22 11:58 America/Chicago",
+    "scope": "phase10b_one_time_holdout_eval",
+    "pre_holdout_audit_path": "outputs/reviews/final_audit.md",
+    "pre_holdout_audit_sha256": "53E58915B83A3E6D87E4F0D088D3EC4C284257AB9528DC3AF90F21F3AA5A86D9"
+  },
+  "verified_hashes": {
+    "split_manifest.json": "A7D370C951737C419640D42B3F534A032D2FDD0A5900A0580B230417D2BFB0D3",
+    "dev_folds.parquet": "B840A0C316F1614167090A1B7ED09CCF03C543229862E897604924D259703D3C",
+    "dev_reference_oof": "8B8C5572D115DBEAD8CB583E02F3522F2A62F3772351EDAE42297C614FCBBDC7",
+    "configs/phase7a_trees_logreg_fold0.yaml": "F1C7AC98B56290991042417561A625A4F4A0B869939A7B130DE3DFE78629B84D",
+    "configs/phase7b_catboost_f05_f1_4.yaml": "8E81E7A3E9E1C8AC21F6B4BB16264114E7182576E638BB9F5D4843313E852C74",
+    "configs/phase5b_5fold_cv.yaml": "C3BC590B653120BD9E11CF5582EF15A77C838E40838B63298E32F525578065A2",
+    "configs/phase7b_xgb_logreg_f05_f1_4.yaml": "0CE8148AED297E077C5275E91E621B6F3D000E2E77CA4FDB50E76B7F8408D4A7",
+    "src/heart_disease_2026/frozen_rank_cdf.py": "EB6C65190350C8508C490B9CEB6757960033CCEB6AB59F46BFE94240D2A4A165",
+    "src/heart_disease_2026/features.py": "C366EEE377F9840CDC504C1637733C9BF575EEF03BE277F1D437DDA72217EEDF",
+    "src/heart_disease_2026/holdout_guard.py": "572F900B3EC33A802C5B6C38184CB31991484C6B03B958E17B0F91654B3FE745",
+    "prior_failed_ledger": "3FCA0E2F28551BB16514E6C68369D047860099328515344EBDF04CF17FD61279",
+    "holdout_manifest.json": "FF89041AD6BA3CFE66098BCCBEBB0F91F05347E7127992791754ED736DDC1B26",
+    "holdout.parquet": "649C2B3570338D04BB9E4511081C5859DFF1F40A73FEA5AD85DB359FEC2F410D"
+  },
+  "predictions_parquet_path": "outputs/predictions/phase10_holdout_predictions_retry_001.parquet",
+  "predictions_parquet_sha256": "2B34F7FA526030584F33297AD16D34469E22784BD5C9BBC3EB56FE9BBA398503",
+  "n_dev": 567000,
+  "n_holdout": 63000,
+  "bootstrap_resamples": 500,
+  "bootstrap_seed": 42,
+  "runtime_versions": {
+    "python": "3.12.13",
+    "catboost": "1.2.10",
+    "lightgbm": "4.7.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "psutil": "7.2.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1"
+  },
+  "version_drift_vs_remote_phase5b_7": {
+    "lightgbm": {
+      "actual": "4.7.0",
+      "reference": "4.6.0"
+    },
+    "numpy": {
+      "actual": "2.5.5",
+      "reference": "2.1.3"
+    },
+    "pandas": {
+      "actual": "3.1.2",
+      "reference": "2.3.3"
+    },
+    "psutil": {
+      "actual": "7.2.2",
+      "reference": "5.9.5"
+    },
+    "pyarrow": {
+      "actual": "26.0.1",
+      "reference": "23.0.1"
+    },
+    "scikit-learn": {
+      "actual": "1.10.0",
+      "reference": "1.6.1"
+    },
+    "xgboost": {
+      "actual": "MISSING",
+      "reference": "3.4.1"
+    }
+  },
+  "weights": {
+    "catboost_f05": 0.7,
+    "lgbm_f05": 0.15,
+    "enhanced_logreg_f05": 0.15
+  },
+  "fold_training_meta": {
+    "catboost_f05": [
+      {
+        "fold": 0,
+        "best_iteration": 483,
+        "inner_val_auc": 0.95512898,
+        "n_features": 52,
+        "f05_fit_sec": 19.657,
+        "model_sec": 150.577,
+        "fold_probs_sha256": "110DF489287E3D8CF1BE17893ED76A632D67306EFCCDA9CD97D83D326D7A3389"
+      },
+      {
+        "fold": 1,
+        "best_iteration": 541,
+        "inner_val_auc": 0.95669902,
+        "n_features": 52,
+        "f05_fit_sec": 20.647,
+        "model_sec": 194.46,
+        "fold_probs_sha256": "25073BDFAC940D5A075C66FF3186FF35EB7EC6B15076D731222FF5E189140155"
+      },
+      {
+        "fold": 2,
+        "best_iteration": 386,
+        "inner_val_auc": 0.95586123,
+        "n_features": 52,
+        "f05_fit_sec": 19.451,
+        "model_sec": 118.559,
+        "fold_probs_sha256": "D31E4766043B987954A23D7203B6F2354C0B270B093835F7BC947AB94D364A6F"
+      },
+      {
+        "fold": 3,
+        "best_iteration": 363,
+        "inner_val_auc": 0.95472193,
+        "n_features": 52,
+        "f05_fit_sec": 19.491,
+        "model_sec": 132.372,
+        "fold_probs_sha256": "AA930F47BB61C2005C576CBDD28DF0DE40F4542909C9B37643D3374A4824E646"
+      },
+      {
+        "fold": 4,
+        "best_iteration": 364,
+        "inner_val_auc": 0.95523449,
+        "n_features": 52,
+        "f05_fit_sec": 19.32,
+        "model_sec": 136.072,
+        "fold_probs_sha256": "A714CCC363F088FEC935526015D315473ADEBEF7539ED09DB371119AC1B8D920"
+      }
+    ],
+    "lgbm_f05": [
+      {
+        "fold": 0,
+        "best_iteration": 397,
+        "inner_val_auc": 0.95501783,
+        "n_features": 52,
+        "f05_fit_sec": 19.657,
+        "model_sec": 22.365,
+        "fold_probs_sha256": "6598AAD65BE18B7BB9FD145C8EF58BC7AA22A859CD2C3E4275A964F0F979C693"
+      },
+      {
+        "fold": 1,
+        "best_iteration": 356,
+        "inner_val_auc": 0.95648611,
+        "n_features": 52,
+        "f05_fit_sec": 20.647,
+        "model_sec": 12.773,
+        "fold_probs_sha256": "EC26ABE68BED1C24EABD66A4258B83E2DE8065608F8DA4ED829320AD7ACC05CA"
+      },
+      {
+        "fold": 2,
+        "best_iteration": 300,
+        "inner_val_auc": 0.95567645,
+        "n_features": 52,
+        "f05_fit_sec": 19.451,
+        "model_sec": 13.985,
+        "fold_probs_sha256": "4D6444DCD0DCCB7A04F922C39A9776B1A947030FD0DA9D86B8C71F6B71DBB3D9"
+      },
+      {
+        "fold": 3,
+        "best_iteration": 329,
+        "inner_val_auc": 0.95461002,
+        "n_features": 52,
+        "f05_fit_sec": 19.491,
+        "model_sec": 23.02,
+        "fold_probs_sha256": "99122AA0C9B103D0AD1E6979027A4109189958689A01452812748E31BC14D538"
+      },
+      {
+        "fold": 4,
+        "best_iteration": 367,
+        "inner_val_auc": 0.9550792,
+        "n_features": 52,
+        "f05_fit_sec": 19.32,
+        "model_sec": 18.068,
+        "fold_probs_sha256": "8FC018048A1B08FEB434FAD6C29D5A2B1820542AE412FF515056615282FE14D0"
+      }
+    ],
+    "enhanced_logreg_f05": [
+      {
+        "fold": 0,
+        "best_iteration": 73,
+        "inner_val_auc": 0.95483874,
+        "n_features": 112,
+        "f05_fit_sec": 19.657,
+        "model_sec": 9.214,
+        "fold_probs_sha256": "E965BD7F960620565B43A16AB9967B7FAE2D4C45D9078663C843795712AC0DF8",
+        "warnings": [
+          "'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default."
+        ]
+      },
+      {
+        "fold": 1,
+        "best_iteration": 72,
+        "inner_val_auc": 0.95633867,
+        "n_features": 112,
+        "f05_fit_sec": 20.647,
+        "model_sec": 8.063,
+        "fold_probs_sha256": "5D21C2C4D0F1F00F6B2BBF79AB7E08719BEDB31E2080F144EC854C47A34D1AE9",
+        "warnings": [
+          "'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default."
+        ]
+      },
+      {
+        "fold": 2,
+        "best_iteration": 64,
+        "inner_val_auc": 0.95548442,
+        "n_features": 112,
+        "f05_fit_sec": 19.451,
+        "model_sec": 7.49,
+        "fold_probs_sha256": "B802618CDA581A7FAAEF5608B6D2AA01B69EC02089CFFD72FE5E3CF6B92074F2",
+        "warnings": [
+          "'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default."
+        ]
+      },
+      {
+        "fold": 3,
+        "best_iteration": 71,
+        "inner_val_auc": 0.95437191,
+        "n_features": 112,
+        "f05_fit_sec": 19.491,
+        "model_sec": 8.841,
+        "fold_probs_sha256": "7DF6553C2CC7C6013F12B3336EA13D6C5C4B814A8159A7BCB2DF0C10423F5DA1",
+        "warnings": [
+          "'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default."
+        ]
+      },
+      {
+        "fold": 4,
+        "best_iteration": 72,
+        "inner_val_auc": 0.95488451,
+        "n_features": 112,
+        "f05_fit_sec": 19.32,
+        "model_sec": 8.534,
+        "fold_probs_sha256": "B1065AEA45E7958623CFC3C3FE8C5A4448E1E603959CFAE724A1D1EB5B58B964",
+        "warnings": [
+          "'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default."
+        ]
+      }
+    ]
+  },
+  "observed_vs_dev_best_iterations": {
+    "catboost_f05": {
+      "observed_holdout_run": [
+        483,
+        541,
+        386,
+        363,
+        364
+      ],
+      "dev_phase5b_7_reference": [
+        483,
+        541,
+        386,
+        363,
+        364
+      ]
+    },
+    "lgbm_f05": {
+      "observed_holdout_run": [
+        397,
+        356,
+        300,
+        329,
+        367
+      ],
+      "dev_phase5b_7_reference": [
+        397,
+        356,
+        300,
+        329,
+        367
+      ]
+    },
+    "enhanced_logreg_f05": {
+      "observed_holdout_run": [
+        73,
+        72,
+        64,
+        71,
+        72
+      ],
+      "dev_phase5b_7_reference": [
+        73,
+        72,
+        64,
+        71,
+        72
+      ]
+    }
+  },
+  "metrics": {
+    "comparator_catboost_f05": {
+      "name": "catboost_f05",
+      "space": "probability",
+      "auroc": 0.95561021,
+      "log_loss": 0.26705615,
+      "brier": 0.08065221,
+      "ece_10bin": 0.00321601
+    },
+    "candidate_e3_rank_cb_lgbm_lr_w70": {
+      "name": "e3_rank_cb_lgbm_lr_w70",
+      "space": "rank",
+      "auroc_only": true,
+      "calibrated_probabilities": false,
+      "auroc": 0.95560105,
+      "log_loss": null,
+      "brier": null,
+      "ece_10bin": null
+    },
+    "paired_comparison_e3_vs_catboost": {
+      "delta_auc": -9.17e-06,
+      "ci95_low": -3.31e-05,
+      "ci95_high": 1.218e-05
+    }
+  }
+}

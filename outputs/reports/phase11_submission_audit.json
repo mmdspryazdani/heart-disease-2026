@@ -1,0 +1,63 @@
+{
+  "valid": true,
+  "checked_at_utc": "2026-12-22T18:45:11+00:00",
+  "submission_path": "outputs/submissions/final_submission.csv",
+  "submission_bytes": 7462614,
+  "submission_sha256": "080EFD7615A1FDC6F63861DBE682FD55C15335F6E506AB5AE9C4B2940E7889A2",
+  "sample_submission_sha256": "FEB4ECCCD93594FA65459D3007E209BA80E26D555C83B245841AE3204EE61384",
+  "raw_header_exact_match": true,
+  "no_index_column": true,
+  "columns": [
+    "id",
+    "Heart Disease"
+  ],
+  "n_rows": 270000,
+  "expected_rows": 270000,
+  "n_unique_ids": 270000,
+  "id_exact_order_match": true,
+  "n_missing": 0,
+  "n_nonfinite": 0,
+  "in_unit_interval": true,
+  "positive_class_label": "Presence",
+  "positive_class_index": 1,
+  "aggregate_stats": {
+    "n_unique_scores": 270000,
+    "min": 0.00012797,
+    "max": 0.99995913,
+    "mean": 0.45008677,
+    "std": 0.40725585,
+    "q01": 0.00190868,
+    "q05": 0.00528458,
+    "q25": 0.036676,
+    "q50": 0.3207526,
+    "q75": 0.92583848,
+    "q95": 0.99597995,
+    "q99": 0.9991615,
+    "hist_10bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "hist_10bin_counts": [
+      99026,
+      21308,
+      12615,
+      9307,
+      8340,
+      8026,
+      9012,
+      10839,
+      17016,
+      74511
+    ]
+  },
+  "row_data_included": false
+}

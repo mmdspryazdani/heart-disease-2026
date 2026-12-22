@@ -1,0 +1,51 @@
+{
+  "decision": "DEC-020",
+  "descriptive_only_folds": "full_5fold_and_folds_1_4_are_in_tuning_descriptive_only",
+  "exploratory": {
+    "config_canonical_sha256": "7F0698E41B573D404A68AC5E89B277286563438979A9724F8B2AE705AE378F98",
+    "config_file_sha256": "0A34F7AD0734A4E3F2FA5DD9A9437844952C4A6FA2B2DE17A621CED2F986AFF6",
+    "config_path": "configs/phase8a_catboost_confirm_t4_exploratory.yaml",
+    "inner_val_auc": 0.95514821,
+    "model_params": {
+      "bootstrap_type": "Bernoulli",
+      "border_count": 254,
+      "depth": 5,
+      "l2_leaf_reg": 1.3940346079873225,
+      "learning_rate": 0.0460039327012576,
+      "random_strength": 3.4211651325607844,
+      "rsm": 0.6137554084460873,
+      "subsample": 0.9637281608315128
+    },
+    "role": "exploratory",
+    "run_id": "phase8a_catboost_confirm_t4_exploratory_001",
+    "trial_number": 4
+  },
+  "frozen_at": "2026-12-20T17:27:00+00:00",
+  "outer_fold_used_for_selection": false,
+  "primary": {
+    "config_canonical_sha256": "65518812D58D62046A5C769EAE96F8C008203BCCC2AF8F859242A3D4D9D7C2C7",
+    "config_file_sha256": "F0AB0C5551C14D9FBDAEAE2BEFB154941A6C4848F4481F4B90BBB49D728E6720",
+    "config_path": "configs/phase8a_catboost_confirm_t5_primary.yaml",
+    "inner_val_auc": 0.955161,
+    "model_params": {
+      "bootstrap_type": "Bernoulli",
+      "border_count": 254,
+      "depth": 4,
+      "l2_leaf_reg": 4.855760824918511,
+      "learning_rate": 0.047302703535145936,
+      "random_strength": 1.6909688751613472,
+      "rsm": 0.6140390480857649,
+      "subsample": 0.9905875140887894
+    },
+    "role": "primary",
+    "run_id": "phase8a_catboost_confirm_t5_primary_001",
+    "trial_number": 5
+  },
+  "primary_evaluation_caveat": "Outer fold 0 was previously reused in Phase 5 pilot and Phase 7A pilot screening; NOT pristine validation.",
+  "primary_evaluation_fold": 0,
+  "selection_metric": "inner_val_roc_auc",
+  "source_manifest_sha256": "AF2508CCA4009A67858774B024C0A064101512447BDF6BB1013884CAF8A53D01",
+  "source_optuna_db_sha256": "530841706142951769EDF2159E0C22146A37364BBB046F88FC55B986B3A3A5A6",
+  "source_results_sha256": "81B158A2F5E2E5D55CF602343D449845C89F21FADDFE188498AA3CDCAAAB4199",
+  "source_tuning_run_id": "phase8a_catboost_tune_b1_002"
+}

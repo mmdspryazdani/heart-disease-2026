@@ -1,0 +1,202 @@
+{
+  "best_iterations": {
+    "phase7_catboost_f05": [
+      483,
+      541,
+      386,
+      363,
+      364
+    ],
+    "t4_exploratory": [
+      579,
+      629,
+      629,
+      707,
+      658
+    ],
+    "t5_primary": [
+      753,
+      876,
+      634,
+      576,
+      731
+    ]
+  },
+  "correlations_full_5fold": {
+    "t4_vs_lgbm_f05": {
+      "pearson": 0.999034,
+      "spearman": 0.998647
+    },
+    "t4_vs_phase7_cb": {
+      "pearson": 0.999817,
+      "spearman": 0.999763
+    },
+    "t5_vs_lgbm_f05": {
+      "pearson": 0.999031,
+      "spearman": 0.998599
+    },
+    "t5_vs_phase7_cb": {
+      "pearson": 0.999839,
+      "spearman": 0.999787
+    },
+    "t5_vs_t4": {
+      "pearson": 0.999846,
+      "spearman": 0.999807
+    }
+  },
+  "descriptive_caveat": "Full 5-fold (567,000 rows) and folds 1-4 (453,600 rows) are IN-TUNING DESCRIPTIVE ONLY because folds 1-4 comprised the fold=0 outer training partition used during Optuna tuning.",
+  "descriptive_folds_1_4_in_tuning": {
+    "catboost_f05_phase7_ref": {
+      "auc": 0.95569932,
+      "brier": 0.08085544,
+      "calib_diff": 0.00079403,
+      "ece_10bin": 0.00126383,
+      "log_loss": 0.26689926,
+      "mean_pred": 0.44913397,
+      "n_rows": 453600,
+      "observed_prev": 0.44833995
+    },
+    "catboost_f05_t4_exploratory": {
+      "auc": 0.95570023,
+      "brier": 0.08086796,
+      "calib_diff": 0.0007216,
+      "ece_10bin": 0.00132861,
+      "log_loss": 0.266906,
+      "mean_pred": 0.44906154,
+      "n_rows": 453600,
+      "observed_prev": 0.44833995
+    },
+    "catboost_f05_t5_primary": {
+      "auc": 0.95571199,
+      "brier": 0.0808491,
+      "calib_diff": 0.00051879,
+      "ece_10bin": 0.00162316,
+      "log_loss": 0.26686873,
+      "mean_pred": 0.44885874,
+      "n_rows": 453600,
+      "observed_prev": 0.44833995
+    }
+  },
+  "descriptive_full_5fold": {
+    "catboost_f05_phase7_ref": {
+      "auc": 0.95567455,
+      "brier": 0.0809255,
+      "calib_diff": 0.00036162,
+      "ece_10bin": 0.00132887,
+      "log_loss": 0.26699791,
+      "mean_pred": 0.44870201,
+      "n_rows": 567000,
+      "observed_prev": 0.44834039
+    },
+    "catboost_f05_t4_exploratory": {
+      "auc": 0.9556695,
+      "brier": 0.08094016,
+      "calib_diff": 0.00036824,
+      "ece_10bin": 0.00131925,
+      "log_loss": 0.26701831,
+      "mean_pred": 0.44870863,
+      "n_rows": 567000,
+      "observed_prev": 0.44834039
+    },
+    "catboost_f05_t5_primary": {
+      "auc": 0.95567673,
+      "brier": 0.0809218,
+      "calib_diff": 0.00020415,
+      "ece_10bin": 0.00154067,
+      "log_loss": 0.2669948,
+      "mean_pred": 0.44854453,
+      "n_rows": 567000,
+      "observed_prev": 0.44834039
+    }
+  },
+  "fold_aurocs": {
+    "catboost_f05_phase7_ref": [
+      0.9555816,
+      0.95481651,
+      0.95530526,
+      0.9566469,
+      0.9560506
+    ],
+    "catboost_f05_t4_exploratory": [
+      0.95554956,
+      0.95481283,
+      0.9552944,
+      0.95664283,
+      0.95605874
+    ],
+    "catboost_f05_t5_primary": [
+      0.9555375,
+      0.95480181,
+      0.95530494,
+      0.95666115,
+      0.95609653
+    ]
+  },
+  "outer_fold0": {
+    "catboost_f05_phase7_ref": {
+      "auc": 0.9555816,
+      "brier": 0.08120574,
+      "calib_diff": -0.00136801,
+      "ece_10bin": 0.00293852,
+      "log_loss": 0.26739251,
+      "mean_pred": 0.44697414,
+      "n_rows": 113400,
+      "observed_prev": 0.44834215
+    },
+    "catboost_f05_t4_exploratory": {
+      "auc": 0.95554956,
+      "brier": 0.08122894,
+      "calib_diff": -0.00104518,
+      "ece_10bin": 0.00281992,
+      "log_loss": 0.26746756,
+      "mean_pred": 0.44729697,
+      "n_rows": 113400,
+      "observed_prev": 0.44834215
+    },
+    "catboost_f05_t5_primary": {
+      "auc": 0.9555375,
+      "brier": 0.08121257,
+      "calib_diff": -0.00105445,
+      "ece_10bin": 0.00281713,
+      "log_loss": 0.26749905,
+      "mean_pred": 0.44728771,
+      "n_rows": 113400,
+      "observed_prev": 0.44834215
+    }
+  },
+  "paired_bootstrap_fold0_B500_seed42": {
+    "catboost_f05_t4_exploratory": {
+      "ci95_high": 2.96e-06,
+      "ci95_low": -7.509e-05,
+      "delta_auc": -3.204e-05,
+      "delta_brier": 2.32e-05,
+      "delta_log_loss": 7.505e-05
+    },
+    "catboost_f05_t5_primary": {
+      "ci95_high": -7.03e-06,
+      "ci95_low": -8.093e-05,
+      "delta_auc": -4.41e-05,
+      "delta_brier": 6.83e-06,
+      "delta_log_loss": 0.00010654
+    }
+  },
+  "primary_outer_fold0_caveat": "Primary tuning-independent comparison is outer fold=0 ONLY (113,400 rows). Outer fold=0 was previously reused in Phase 5 pilot and Phase 7A pilot screening; NOT pristine validation.",
+  "promotion_check_outer_fold0": {
+    "catboost_f05_t4_exploratory": {
+      "calibration_win": false,
+      "discrimination_win": false,
+      "qualifies": false
+    },
+    "catboost_f05_t5_primary": {
+      "calibration_win": false,
+      "discrimination_win": false,
+      "qualifies": false
+    }
+  },
+  "runtimes_sec": {
+    "phase8a_catboost_confirm_t4_exploratory_001": 950.816,
+    "phase8a_catboost_confirm_t5_primary_001": 921.646,
+    "phase8a_catboost_tune_b1_001_failed": 35.614,
+    "phase8a_catboost_tune_b1_002_complete": 1697.12
+  }
+}
