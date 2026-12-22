@@ -1,5 +1,7 @@
 # Heart Disease 2026 — Reproducible Tabular ML Portfolio
 
+[![Tests](https://github.com/mmdspryazdani/heart-disease-2026/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/mmdspryazdani/heart-disease-2026/actions/workflows/tests.yml)
+
 A leakage-controlled, retrospective educational machine learning pipeline built for **Kaggle Playground Series S6E2** (`playground-series-s6e2`), predicting binary heart disease presence (`Absence=0`, `Presence=1`) evaluated by **ROC-AUC**.
 
 > **Disclaimer:** Trained strictly on a **synthetic competition dataset**. This repository is an educational portfolio project only and is **NOT a clinical diagnostic, screening, or risk-stratification tool**.
