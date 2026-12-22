@@ -1,0 +1,59 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Raw, external, processed, and restricted datasets (NEVER commit)
+data/raw/
+data/external/
+data/processed/
+data/restricted/
+*.csv
+!experiments.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Credentials, API tokens, and secrets (NEVER commit)
+.env
+.env.*
+kaggle.json
+.kaggle/
+*token*
+*secret*
+*credential*
+*.pem
+*.key
+
+# Temporary Kaggle staging & large outputs
+outputs/kaggle_staging/
+outputs/models/
+outputs/oof/
+outputs/predictions/
+outputs/submissions/
+*.pkl
+*.joblib
+*.model
+*.cbm
+*.ubj
+*.pt
+*.pth
+*.onnx
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+pipeline protocol.docx
