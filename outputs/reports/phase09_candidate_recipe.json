@@ -1,0 +1,65 @@
+{
+  "benchmark_model": "catboost_f05",
+  "benchmark_pooled_5fold_auc": 0.95567455,
+  "fallback_to_single_catboost": false,
+  "frozen": false,
+  "generated_at": "2026-12-22T16:31:22+00:00",
+  "input_hashes": {
+    "combined_split_checksum": "DBCF04AEF5036E21AF6466EA11FD2BDFB32F0FFA52666EF2A96D0E48B8D71F1A",
+    "dev_folds_sha256": "B840A0C316F1614167090A1B7ED09CCF03C543229862E897604924D259703D3C",
+    "oof_input_sha256": "8B8C5572D115DBEAD8CB583E02F3522F2A62F3772351EDAE42297C614FCBBDC7"
+  },
+  "phase11_test_prediction_prerequisite": "Phase 7B deferred test predictions; generate test predictions strictly for participating models before any submission.",
+  "recipe_details": {
+    "C": null,
+    "bootstrap_vs_catboost_f05": {
+      "ci95_high": 2.87e-05,
+      "ci95_low": 9.84e-06,
+      "delta_auc": 1.96e-05
+    },
+    "family": "E3",
+    "fold_params": null,
+    "fold_weights": null,
+    "logit_eps": null,
+    "mean_weights": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "metrics": {
+      "brier": null,
+      "calib_diff": null,
+      "ece_10bin": null,
+      "fold_aucs": [
+        0.95560104,
+        0.95482547,
+        0.95532216,
+        0.95666608,
+        0.95605615
+      ],
+      "log_loss": null,
+      "mean_fold_auc": 0.95569418,
+      "mean_pred": null,
+      "n_rows": 567000,
+      "note": "Rank blend is AUROC-only (not calibrated probabilities).",
+      "observed_prev": 0.44834039,
+      "pooled_oof_auc": 0.95569415,
+      "sd_fold_auc": 0.00070309
+    },
+    "models": [
+      "catboost_f05",
+      "lgbm_f05",
+      "enhanced_logreg_f05"
+    ],
+    "promotion_check": {
+      "calibration_win": false,
+      "discrimination_win": true,
+      "note": "E3 rank blend cannot trigger calibration win.",
+      "qualifies": true
+    },
+    "rank_inference_rule": "frozen_dev_cdf_interpolation",
+    "space": "rank"
+  },
+  "selected_candidate": "e3_rank_cb_lgbm_lr_w70",
+  "status": "CANDIDATE_PENDING_OWNER_GATE4_FREEZE"
+}

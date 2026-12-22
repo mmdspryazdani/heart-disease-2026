@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0",
+  "status": "FROZEN_BY_OWNER_GATE4",
+  "frozen": true,
+  "frozen_at_utc": "2026-12-22T16:45:00+00:00",
+  "owner_approval": {
+    "approved_at_local": "2026-12-22 10:43 America/Chicago",
+    "approved_by": "owner",
+    "decision_ref": "DEC-024",
+      "approval_statement": "i approve it. (Gate 4 model freeze: e3_rank_cb_lgbm_lr_w70 only)"
+  },
+  "selected_model": {
+    "name": "e3_rank_cb_lgbm_lr_w70",
+    "family": "E3",
+    "space": "rank",
+    "auroc_only": true,
+    "calibrated_probabilities": false,
+    "participating_models": [
+      "catboost_f05",
+      "lgbm_f05",
+      "enhanced_logreg_f05"
+    ],
+    "weights": {
+      "catboost_f05": 0.7,
+      "lgbm_f05": 0.15,
+      "enhanced_logreg_f05": 0.15
+    },
+    "weights_sum": 1.0,
+    "excluded_models": [
+      "xgb_f05",
+      "mlp_cpu_f05",
+      "phase8a_cb_t5_primary",
+      "phase8a_cb_t4_exploratory"
+    ],
+    "development_metrics_nested_weight_estimate": {
+      "note": "nested-weight development estimates (shared base-model training dependencies; NOT pristine independent validation)",
+      "pooled_oof_auc_per_fold_rank": 0.95569415,
+      "mean_fold_auc": 0.95569418,
+      "sd_fold_auc": 0.00070309,
+      "fold_aucs": [
+        0.95560104,
+        0.95482547,
+        0.95532216,
+        0.95666608,
+        0.95605615
+      ],
+      "delta_auc_vs_comparator": 1.96e-05,
+      "paired_bootstrap_ci95_vs_comparator": [
+        9.84e-06,
+        2.87e-05
+      ],
+      "bootstrap_resamples": 500,
+      "bootstrap_seed": 42,
+      "pooled_oof_auc_frozen_dev_cdf_check": 0.95568953,
+      "delta_frozen_dev_cdf_vs_per_fold_rank": -4.62e-06,
+      "delta_frozen_dev_cdf_vs_comparator": 1.498e-05
+    }
+  },
+  "baseline_comparator": {
+    "name": "catboost_f05",
+    "run_id": "phase7b_catboost_f05_5fold",
+    "source_oof_path": "outputs/oof/oof_5fold_phase7b_all_models.parquet",
+    "source_oof_sha256": "8B8C5572D115DBEAD8CB583E02F3522F2A62F3772351EDAE42297C614FCBBDC7",
+    "pooled_oof_auc": 0.95567455,
+    "mean_fold_auc": 0.95568017,
+    "sd_fold_auc": 0.00070142,
+    "fold_aucs": [
+      0.9555816,
+      0.95481651,
+      0.95530526,
+      0.9566469,
+      0.9560506
+    ],
+    "log_loss": 0.26699791,
+    "brier": 0.0809255,
+    "ece_10bin": 0.00132887
+  },
+  "candidate_provenance": {
+    "phase09_candidate_recipe_path": "outputs/reports/phase09_candidate_recipe.json",
+    "phase09_candidate_recipe_sha256": "E283CE0284AD57A5B3C0A9E95F8C17ACC2D63C5C4F467AF475DCB832EA3EC984",
+    "phase09_summary_path": "outputs/reports/phase09_summary.json",
+    "phase09_summary_sha256": "02ACB5339133812ED65CD7D0E26785811FD54B86C788FE1B03C9587B3A150FE5",
+    "phase09_results_md_path": "outputs/reports/phase09_results.md",
+    "phase09_results_md_sha256": "E907B152F15827368CE4E28F0BAC349CAD9B8B6FEFB5643C991C50A3280A92BF",
+    "phase09_gate3_review_path": "outputs/reviews/phase09_review_2026-12-22.md",
+    "phase09_gate3_review_sha256": "2F832E579994A41AF61405096AC7BB6BE068CCE6F150620EA38D95D02DED22C8",
+    "phase09_oof_parquet_path": "outputs/oof/oof_5fold_phase9_ensembles.parquet",
+    "phase09_oof_parquet_sha256": "35F04596188757FF9529A294D6570D29985E888741948E2E51B2F4FC90726AEB"
+  },
+  "data_and_split_locks": {
+    "external_data_allowed": false,
+    "synthetic_only": true,
+    "train_csv_sha256": "B462C43A8DFE19A8A6966038F590D8E15A9ABED5FC9479F3AE5D99077B9855DC",
+    "test_csv_sha256": "6A43F65F769C78A381DCC942DCC6BDB68174D7B689BF1C5476218691431E7510",
+    "sample_submission_sha256": "FEB4ECCCD93594FA65459D3007E209BA80E26D555C83B245841AE3204EE61384",
+    "split_manifest_path": "outputs/splits/split_manifest.json",
+    "split_manifest_sha256": "A7D370C951737C419640D42B3F534A032D2FDD0A5900A0580B230417D2BFB0D3",
+    "combined_split_checksum": "DBCF04AEF5036E21AF6466EA11FD2BDFB32F0FFA52666EF2A96D0E48B8D71F1A",
+    "dev_folds_path": "outputs/splits/dev_folds.parquet",
+    "dev_folds_sha256": "B840A0C316F1614167090A1B7ED09CCF03C543229862E897604924D259703D3C",
+    "holdout_status": "LOCKED_ZERO_EVALUATIONS",
+    "holdout_rows": 63000,
+    "dev_rows": 567000
+  },
+  "base_model_recipes": {
+    "catboost_f05": {
+      "family": "catboost",
+      "preprocessing": "raw_13 + F05 inner-5-fold smoothed target encoding (smoothing=[10.0, 50.0, 200.0], include_numeric_exact=true, include_interactions=false) + 8 native categoricals",
+      "n_model_features": 52,
+      "config_files": [
+        {
+          "path": "configs/phase7a_trees_logreg_fold0.yaml",
+          "sha256": "F1C7AC98B56290991042417561A625A4F4A0B869939A7B130DE3DFE78629B84D",
+          "folds": [
+            0
+          ]
+        },
+        {
+          "path": "configs/phase7b_catboost_f05_f1_4.yaml",
+          "sha256": "8E81E7A3E9E1C8AC21F6B4BB16264114E7182576E638BB9F5D4843313E852C74",
+          "folds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "hyperparameters": {
+        "iterations": 3000,
+        "learning_rate": 0.05,
+        "depth": 6,
+        "l2_leaf_reg": 3.0,
+        "seed": 42
+      },
+      "iteration_policy": "per-fold inner 10% validation early stopping (early_stopping_rounds=50); observed dev best_iterations=[483, 541, 386, 363, 364]",
+      "observed_dev_best_iterations": [
+        483,
+        541,
+        386,
+        363,
+        364
+      ]
+    },
+    "lgbm_f05": {
+      "family": "lightgbm",
+      "preprocessing": "raw_13 + F05 inner-5-fold smoothed target encoding (smoothing=[10.0, 50.0, 200.0], include_numeric_exact=true, include_interactions=false)",
+      "n_model_features": 52,
+      "config_files": [
+        {
+          "path": "configs/phase5b_5fold_cv.yaml",
+          "sha256": "C3BC590B653120BD9E11CF5582EF15A77C838E40838B63298E32F525578065A2",
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "hyperparameters": {
+        "n_estimators": 3000,
+        "learning_rate": 0.03,
+        "num_leaves": 31,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "min_child_samples": 20,
+        "seed": 42
+      },
+      "iteration_policy": "per-fold inner 10% validation early stopping (early_stopping_rounds=50); observed dev best_iterations=[397, 356, 300, 329, 367]",
+      "observed_dev_best_iterations": [
+        397,
+        356,
+        300,
+        329,
+        367
+      ]
+    },
+    "enhanced_logreg_f05": {
+      "family": "logistic_regression_spline_interactions",
+      "preprocessing": "raw_13 + F05 inner-5-fold smoothed target encoding + one-hot categories + splines (n_knots=6, degree=3) + pairwise interactions (fit strictly per fold)",
+      "n_model_features": 112,
+      "config_files": [
+        {
+          "path": "configs/phase7a_trees_logreg_fold0.yaml",
+          "sha256": "F1C7AC98B56290991042417561A625A4F4A0B869939A7B130DE3DFE78629B84D",
+          "folds": [
+            0
+          ]
+        },
+        {
+          "path": "configs/phase7b_xgb_logreg_f05_f1_4.yaml",
+          "sha256": "0CE8148AED297E077C5275E91E621B6F3D000E2E77CA4FDB50E76B7F8408D4A7",
+          "folds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "hyperparameters": {
+        "C": 0.5,
+        "max_iter": 1000,
+        "solver": "lbfgs",
+        "spline_n_knots": 6,
+        "spline_degree": 3,
+        "seed": 42
+      },
+      "iteration_policy": "L-BFGS convergence (max_iter=1000); observed dev iterations=[73, 72, 64, 71, 72]",
+      "observed_dev_best_iterations": [
+        73,
+        72,
+        64,
+        71,
+        72
+      ]
+    }
+  },
+  "rank_transform_and_inference_spec": {
+    "rule_name": "frozen_dev_cdf_interpolation",
+    "helper_module": "src/heart_disease_2026/frozen_rank_cdf.py",
+    "helper_sha256": "EB6C65190350C8508C490B9CEB6757960033CCEB6AB59F46BFE94240D2A4A165",
+    "helper_tests": "tests/test_frozen_rank_cdf.py",
+    "helper_tests_sha256": "54D2E492A069B87B7791FDF7C948CD70A93288E70F104F004860D9265A72F602",
+    "dev_reference_oof_path": "outputs/oof/oof_5fold_phase7b_all_models.parquet",
+    "dev_reference_oof_sha256": "8B8C5572D115DBEAD8CB583E02F3522F2A62F3772351EDAE42297C614FCBBDC7",
+    "n_dev": 567000,
+    "tie_handling": "average-tie mid-rank on unique sorted dev values: cdf_mid = (cum_lo + 0.5 * count) / n_dev; equal query values map identically",
+    "endpoint_handling": "clamp below dev min to left_value = 0.5 / 567000 (8.818e-7); clamp above dev max to right_value = 1.0 - 0.5 / 567000 (0.9999991182)",
+    "interpolation": "piecewise-linear np.interp(p_query, x_uniq, cdf_mid, left=left_value, right=right_value)",
+    "per_model_dev_cdf_bounds": {
+      "catboost_f05": {
+        "n_uniq": 566974,
+        "x_min": 0.0001125,
+        "x_max": 0.9999747886
+      },
+      "lgbm_f05": {
+        "n_uniq": 566577,
+        "x_min": 0.0008846659,
+        "x_max": 0.999278126
+      },
+      "enhanced_logreg_f05": {
+        "n_uniq": 567000,
+        "x_min": 6.38828e-05,
+        "x_max": 0.9999950151
+      }
+    },
+    "fold_aggregation_order": [
+      "1. Train 5 fold models per participating base model strictly on development folds [0,1,2,3,4] with frozen preprocessing & inner 10% early stopping.",
+      "2. Predict target query rows (holdout once in Phase 10, or test in Phase 11) in canonical ID-aligned order for each fold f in [0,1,2,3,4].",
+      "3. Average fold probabilities per model first: p_m = mean_{f=0..4}(p_{m,f}).",
+      "4. Apply each model's own frozen development OOF empirical CDF interpolation (no peeking at query distribution): r_m = apply_frozen_dev_cdf(p_m, cdf_m).",
+      "5. Combine deterministically: score_e3 = 0.70 * r_catboost_f05 + 0.15 * r_lgbm_f05 + 0.15 * r_enhanced_logreg_f05.",
+      "6. Compare score_e3 vs single comparator p_catboost_f05 using AUROC + paired bootstrap (seed=42). Report rank output as AUROC-only (not calibrated probabilities)."
+    ]
+  },
+  "environment_versions": {
+    "remote_training_kaggle_cpu_phase5b_7a_7b": {
+      "catboost": "1.2.10",
+      "lightgbm": "4.6.0",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "psutil": "5.9.5",
+      "pyarrow": "23.0.1",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1"
+    },
+    "local_ensemble_and_freeze_venv": {
+      "python": "3.12.13",
+      "catboost": "1.2.10",
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "psutil": "7.2.2",
+      "pyarrow": "26.0.1",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1"
+    }
+  },
+  "git_and_working_tree_state": {
+    "git_exe": "git",
+    "git_head_commit": "9b0206f9e40a9d79c894d142c9f15ee29e87be3f",
+    "working_tree_dirty": true,
+    "uncommitted_changes_note": "Historical snapshot taken before local final commit (redacted for portfolio release).",
+    "key_working_file_sha256": {
+      "configs/phase09_ensemble.yaml": "D231277D39EFB02DA561B2F8A7A7C78CC0660BA53C0D1EFBA22C739D0881942A",
+      "configs/phase5b_5fold_cv.yaml": "C3BC590B653120BD9E11CF5582EF15A77C838E40838B63298E32F525578065A2",
+      "configs/phase7a_trees_logreg_fold0.yaml": "F1C7AC98B56290991042417561A625A4F4A0B869939A7B130DE3DFE78629B84D",
+      "configs/phase7b_catboost_f05_f1_4.yaml": "8E81E7A3E9E1C8AC21F6B4BB16264114E7182576E638BB9F5D4843313E852C74",
+      "configs/phase7b_xgb_logreg_f05_f1_4.yaml": "0CE8148AED297E077C5275E91E621B6F3D000E2E77CA4FDB50E76B7F8408D4A7",
+      "src/heart_disease_2026/phase9_ensemble.py": "D3879E3E56BB8FBFA35168CE3A0020B9A89C2B08577790E6C5A7B1A68C52BE34",
+      "src/heart_disease_2026/frozen_rank_cdf.py": "EB6C65190350C8508C490B9CEB6757960033CCEB6AB59F46BFE94240D2A4A165",
+      "src/heart_disease_2026/features.py": "C366EEE377F9840CDC504C1637733C9BF575EEF03BE277F1D437DDA72217EEDF",
+      "src/heart_disease_2026/holdout_guard.py": "572F900B3EC33A802C5B6C38184CB31991484C6B03B958E17B0F91654B3FE745",
+      "src/heart_disease_2026/phase5b_cv.py": "2B3BE81299A3D71FE604BF6073EF02B17B18331C469E59981D05BA368D663136",
+      "src/heart_disease_2026/phase7a.py": "D09847380EA252A73A9D3EA17402F3D0895EBDAD8BDABD5BEACE0BE0E68C7891",
+      "src/heart_disease_2026/phase7b.py": "052EC2F102E5D234F5C05CA06AD3F1AC768767D424761ACF3FE2A5DA990152F5",
+      "tests/test_phase9_ensemble.py": "8BDD9DC61E46D4278342807563060BFA2674F03796E6F539873DAE17A4C7687A",
+      "tests/test_frozen_rank_cdf.py": "54D2E492A069B87B7791FDF7C948CD70A93288E70F104F004860D9265A72F602"
+    }
+  },
+  "evaluation_command_and_prerequisites": {
+    "phase09_reproduction_command": ".venv\\Scripts\\python.exe -m heart_disease_2026.phase9_ensemble --config configs/phase09_ensemble.yaml --project-root .",
+    "phase09_tests_command": ".venv\\Scripts\\python.exe -m pytest tests/test_phase9_ensemble.py tests/test_frozen_rank_cdf.py -v",
+    "phase10_planned_command": "MISSING_NOT_YET_IMPLEMENTED (requires fresh Phase 10 pre-holdout audit, dedicated one-time holdout runner using this frozen recipe, and explicit owner holdout-access approval)",
+    "outstanding_blockers_and_prerequisites": [
+      "NO_EXECUTABLE_PHASE10_HOLDOUT_RUNNER: Dedicated one-time Phase 10 holdout evaluation script is not yet implemented.",
+      "FRESH_SESSION_PRE_HOLDOUT_AUDIT_REQUIRED: Per PROTOCOL.md Section 14, a separate fresh-session adversarial audit must complete before holdout access.",
+      "OWNER_HOLDOUT_ACCESS_APPROVAL_REQUIRED: Explicit separate approval required before unlocking data/restricted/holdout.parquet once.",
+      "UNCOMMITTED_WORKING_TREE: Git HEAD is still 9b0206f9e40a9d79c894d142c9f15ee29e87be3f; Phases 5-9 changes remain uncommitted pending owner commit decision.",
+      "PHASE11_TEST_PREDICTIONS_DEFERRED: Test predictions must be generated strictly for catboost_f05, lgbm_f05, and enhanced_logreg_f05 on frozen recipes before any submission."
+    ]
+  }
+}

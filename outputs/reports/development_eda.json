@@ -1,0 +1,1613 @@
+{
+  "categorical_target_rates": {
+    "Chest pain type": [
+      {
+        "Chest pain type": "1.0",
+        "ci_95_high": 0.110997,
+        "ci_95_low": 0.103452,
+        "n": 25829,
+        "presence_count": 2768,
+        "rate": 0.107166,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "2.0",
+        "ci_95_high": 0.164039,
+        "ci_95_low": 0.158485,
+        "n": 67358,
+        "presence_count": 10861,
+        "rate": 0.161243,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "3.0",
+        "ci_95_high": 0.192478,
+        "ci_95_low": 0.188822,
+        "n": 177457,
+        "presence_count": 33831,
+        "rate": 0.190643,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "4.0",
+        "ci_95_high": 0.699288,
+        "ci_95_low": 0.695981,
+        "n": 296356,
+        "presence_count": 206749,
+        "rate": 0.697637,
+        "small_sample_flag": false
+      }
+    ],
+    "EKG results": [
+      {
+        "EKG results": "0.0",
+        "ci_95_high": 0.343132,
+        "ci_95_low": 0.33967,
+        "n": 288258,
+        "presence_count": 98411,
+        "rate": 0.341399,
+        "small_sample_flag": false
+      },
+      {
+        "EKG results": "1.0",
+        "ci_95_high": 0.380582,
+        "ci_95_low": 0.326534,
+        "n": 1198,
+        "presence_count": 423,
+        "rate": 0.353088,
+        "small_sample_flag": false
+      },
+      {
+        "EKG results": "2.0",
+        "ci_95_high": 0.561667,
+        "ci_95_low": 0.557974,
+        "n": 277544,
+        "presence_count": 155375,
+        "rate": 0.559821,
+        "small_sample_flag": false
+      }
+    ],
+    "Exercise angina": [
+      {
+        "Exercise angina": "0.0",
+        "ci_95_high": 0.314752,
+        "ci_95_low": 0.311918,
+        "n": 411712,
+        "presence_count": 129003,
+        "rate": 0.313333,
+        "small_sample_flag": false
+      },
+      {
+        "Exercise angina": "1.0",
+        "ci_95_high": 0.808241,
+        "ci_95_low": 0.804309,
+        "n": 155288,
+        "presence_count": 125206,
+        "rate": 0.806283,
+        "small_sample_flag": false
+      }
+    ],
+    "FBS over 120": [
+      {
+        "FBS over 120": "0.0",
+        "ci_95_high": 0.44484,
+        "ci_95_low": 0.442144,
+        "n": 521602,
+        "presence_count": 231326,
+        "rate": 0.443491,
+        "small_sample_flag": false
+      },
+      {
+        "FBS over 120": "1.0",
+        "ci_95_high": 0.508652,
+        "ci_95_low": 0.499454,
+        "n": 45398,
+        "presence_count": 22883,
+        "rate": 0.504053,
+        "small_sample_flag": false
+      }
+    ],
+    "Number of vessels fluro": [
+      {
+        "Number of vessels fluro": "0.0",
+        "ci_95_high": 0.304489,
+        "ci_95_low": 0.301646,
+        "n": 401296,
+        "presence_count": 121619,
+        "rate": 0.303066,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "1.0",
+        "ci_95_high": 0.732111,
+        "ci_95_low": 0.726494,
+        "n": 96166,
+        "presence_count": 70135,
+        "rate": 0.729312,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "2.0",
+        "ci_95_high": 0.899875,
+        "ci_95_low": 0.894495,
+        "n": 48957,
+        "presence_count": 43925,
+        "rate": 0.897216,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "3.0",
+        "ci_95_high": 0.904363,
+        "ci_95_low": 0.896178,
+        "n": 20581,
+        "presence_count": 18530,
+        "rate": 0.900345,
+        "small_sample_flag": false
+      }
+    ],
+    "Sex": [
+      {
+        "Sex": "0.0",
+        "ci_95_high": 0.180355,
+        "ci_95_low": 0.176622,
+        "n": 161681,
+        "presence_count": 28857,
+        "rate": 0.178481,
+        "small_sample_flag": false
+      },
+      {
+        "Sex": "1.0",
+        "ci_95_high": 0.557516,
+        "ci_95_low": 0.554457,
+        "n": 405319,
+        "presence_count": 225352,
+        "rate": 0.555987,
+        "small_sample_flag": false
+      }
+    ],
+    "Slope of ST": [
+      {
+        "Slope of ST": "1.0",
+        "ci_95_high": 0.263764,
+        "ci_95_low": 0.260728,
+        "n": 322609,
+        "presence_count": 84602,
+        "rate": 0.262243,
+        "small_sample_flag": false
+      },
+      {
+        "Slope of ST": "2.0",
+        "ci_95_high": 0.694075,
+        "ci_95_low": 0.690306,
+        "n": 230411,
+        "presence_count": 159489,
+        "rate": 0.692194,
+        "small_sample_flag": false
+      },
+      {
+        "Slope of ST": "3.0",
+        "ci_95_high": 0.731098,
+        "ci_95_low": 0.716275,
+        "n": 13980,
+        "presence_count": 10118,
+        "rate": 0.723748,
+        "small_sample_flag": false
+      }
+    ],
+    "Thallium": [
+      {
+        "Thallium": "3.0",
+        "ci_95_high": 0.199536,
+        "ci_95_low": 0.196836,
+        "n": 335075,
+        "presence_count": 66406,
+        "rate": 0.198182,
+        "small_sample_flag": false
+      },
+      {
+        "Thallium": "6.0",
+        "ci_95_high": 0.696351,
+        "ci_95_low": 0.678033,
+        "n": 9839,
+        "presence_count": 6762,
+        "rate": 0.687265,
+        "small_sample_flag": false
+      },
+      {
+        "Thallium": "7.0",
+        "ci_95_high": 0.816793,
+        "ci_95_low": 0.813564,
+        "n": 222086,
+        "presence_count": 181041,
+        "rate": 0.815184,
+        "small_sample_flag": false
+      }
+    ]
+  },
+  "completed_at": "2026-12-17T16:42:49+00:00",
+  "config_sha256": "A72C5EEAFB625B2B360F52B5F41522E6CC0EE5E3E1C4E7041336FDACA7FD95B5",
+  "dev_ids_sha256": "AA7EF2000791E2216FF4A1CB0C913C76BF89A2571A92170473B5507B05E40B7B",
+  "dev_overall_presence_rate": 0.44834,
+  "git_commit": "0ae479a5cd6a850b50631323daee1f2c92608f20",
+  "hardware": {
+    "cpu_logical_cores": 4,
+    "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python_version": "3.13.18",
+    "ram_total_gb": 31.35
+  },
+  "holdout_rows_included": 0,
+  "interactions": {
+    "Age_coarse_x_MaxHR_coarse": [
+      {
+        "Age_coarse": "(25, 45]",
+        "MaxHR_coarse": "(60, 130]",
+        "ci_95_high": 0.71603,
+        "ci_95_low": 0.699453,
+        "n": 11561,
+        "presence_count": 8183,
+        "rate": 0.707811,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(25, 45]",
+        "MaxHR_coarse": "(130, 150]",
+        "ci_95_high": 0.445469,
+        "ci_95_low": 0.432901,
+        "n": 23954,
+        "presence_count": 10520,
+        "rate": 0.439175,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(25, 45]",
+        "MaxHR_coarse": "(150, 170]",
+        "ci_95_high": 0.222005,
+        "ci_95_low": 0.214836,
+        "n": 51035,
+        "presence_count": 11146,
+        "rate": 0.218399,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(25, 45]",
+        "MaxHR_coarse": "(170, 210]",
+        "ci_95_high": 0.093167,
+        "ci_95_low": 0.086115,
+        "n": 25207,
+        "presence_count": 2258,
+        "rate": 0.089578,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(45, 55]",
+        "MaxHR_coarse": "(60, 130]",
+        "ci_95_high": 0.800425,
+        "ci_95_low": 0.790181,
+        "n": 23831,
+        "presence_count": 18954,
+        "rate": 0.795351,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(45, 55]",
+        "MaxHR_coarse": "(130, 150]",
+        "ci_95_high": 0.560124,
+        "ci_95_low": 0.550804,
+        "n": 43682,
+        "presence_count": 24264,
+        "rate": 0.555469,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(45, 55]",
+        "MaxHR_coarse": "(150, 170]",
+        "ci_95_high": 0.309301,
+        "ci_95_low": 0.303028,
+        "n": 82948,
+        "presence_count": 25395,
+        "rate": 0.306156,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(45, 55]",
+        "MaxHR_coarse": "(170, 210]",
+        "ci_95_high": 0.138719,
+        "ci_95_low": 0.131771,
+        "n": 37217,
+        "presence_count": 5032,
+        "rate": 0.135207,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(55, 65]",
+        "MaxHR_coarse": "(60, 130]",
+        "ci_95_high": 0.885038,
+        "ci_95_low": 0.878384,
+        "n": 36195,
+        "presence_count": 31915,
+        "rate": 0.881752,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(55, 65]",
+        "MaxHR_coarse": "(130, 150]",
+        "ci_95_high": 0.708056,
+        "ci_95_low": 0.700569,
+        "n": 57090,
+        "presence_count": 40210,
+        "rate": 0.704327,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(55, 65]",
+        "MaxHR_coarse": "(150, 170]",
+        "ci_95_high": 0.460067,
+        "ci_95_low": 0.453661,
+        "n": 92923,
+        "presence_count": 42453,
+        "rate": 0.456862,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(55, 65]",
+        "MaxHR_coarse": "(170, 210]",
+        "ci_95_high": 0.231374,
+        "ci_95_low": 0.222726,
+        "n": 36054,
+        "presence_count": 8185,
+        "rate": 0.227021,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(65, 80]",
+        "MaxHR_coarse": "(60, 130]",
+        "ci_95_high": 0.889809,
+        "ci_95_low": 0.875317,
+        "n": 7574,
+        "presence_count": 6686,
+        "rate": 0.882757,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(65, 80]",
+        "MaxHR_coarse": "(130, 150]",
+        "ci_95_high": 0.728021,
+        "ci_95_low": 0.711724,
+        "n": 11662,
+        "presence_count": 8396,
+        "rate": 0.719945,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(65, 80]",
+        "MaxHR_coarse": "(150, 170]",
+        "ci_95_high": 0.479466,
+        "ci_95_low": 0.465182,
+        "n": 18767,
+        "presence_count": 8864,
+        "rate": 0.472318,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(65, 80]",
+        "MaxHR_coarse": "(170, 210]",
+        "ci_95_high": 0.249377,
+        "ci_95_low": 0.229801,
+        "n": 7300,
+        "presence_count": 1748,
+        "rate": 0.239452,
+        "small_sample_flag": false
+      }
+    ],
+    "Age_coarse_x_Sex": [
+      {
+        "Age_coarse": "(25, 45]",
+        "Sex": "0",
+        "ci_95_high": 0.101659,
+        "ci_95_low": 0.095723,
+        "n": 38773,
+        "presence_count": 3825,
+        "rate": 0.098651,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(25, 45]",
+        "Sex": "1",
+        "ci_95_high": 0.39105,
+        "ci_95_low": 0.383981,
+        "n": 72984,
+        "presence_count": 28282,
+        "rate": 0.38751,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(45, 55]",
+        "Sex": "0",
+        "ci_95_high": 0.150988,
+        "ci_95_low": 0.145183,
+        "n": 57530,
+        "presence_count": 8518,
+        "rate": 0.148062,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(45, 55]",
+        "Sex": "1",
+        "ci_95_high": 0.503124,
+        "ci_95_low": 0.497691,
+        "n": 130148,
+        "presence_count": 65127,
+        "rate": 0.500407,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(55, 65]",
+        "Sex": "0",
+        "ci_95_high": 0.25468,
+        "ci_95_low": 0.247395,
+        "n": 54422,
+        "presence_count": 13661,
+        "rate": 0.25102,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(55, 65]",
+        "Sex": "1",
+        "ci_95_high": 0.652314,
+        "ci_95_low": 0.647751,
+        "n": 167840,
+        "presence_count": 109102,
+        "rate": 0.650036,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(65, 80]",
+        "Sex": "0",
+        "ci_95_high": 0.268706,
+        "ci_95_low": 0.252273,
+        "n": 10956,
+        "presence_count": 2853,
+        "rate": 0.260405,
+        "small_sample_flag": false
+      },
+      {
+        "Age_coarse": "(65, 80]",
+        "Sex": "1",
+        "ci_95_high": 0.66998,
+        "ci_95_low": 0.659997,
+        "n": 34347,
+        "presence_count": 22841,
+        "rate": 0.665007,
+        "small_sample_flag": false
+      }
+    ],
+    "ChestPain_x_ExerciseAngina": [
+      {
+        "Chest pain type": "1.0",
+        "Exercise angina": "0.0",
+        "ci_95_high": 0.076391,
+        "ci_95_low": 0.069625,
+        "n": 22705,
+        "presence_count": 1656,
+        "rate": 0.072935,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "1.0",
+        "Exercise angina": "1.0",
+        "ci_95_high": 0.372911,
+        "ci_95_low": 0.33935,
+        "n": 3124,
+        "presence_count": 1112,
+        "rate": 0.355954,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "2.0",
+        "Exercise angina": "0.0",
+        "ci_95_high": 0.11657,
+        "ci_95_low": 0.111418,
+        "n": 58446,
+        "presence_count": 6661,
+        "rate": 0.113968,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "2.0",
+        "Exercise angina": "1.0",
+        "ci_95_high": 0.481648,
+        "ci_95_low": 0.460926,
+        "n": 8912,
+        "presence_count": 4200,
+        "rate": 0.471275,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "3.0",
+        "Exercise angina": "0.0",
+        "ci_95_high": 0.134325,
+        "ci_95_low": 0.130904,
+        "n": 151080,
+        "presence_count": 20034,
+        "rate": 0.132605,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "3.0",
+        "Exercise angina": "1.0",
+        "ci_95_high": 0.529093,
+        "ci_95_low": 0.517039,
+        "n": 26377,
+        "presence_count": 13797,
+        "rate": 0.523069,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "4.0",
+        "Exercise angina": "0.0",
+        "ci_95_high": 0.563089,
+        "ci_95_low": 0.558497,
+        "n": 179481,
+        "presence_count": 100652,
+        "rate": 0.560795,
+        "small_sample_flag": false
+      },
+      {
+        "Chest pain type": "4.0",
+        "Exercise angina": "1.0",
+        "ci_95_high": 0.909427,
+        "ci_95_low": 0.90611,
+        "n": 116875,
+        "presence_count": 106097,
+        "rate": 0.907782,
+        "small_sample_flag": false
+      }
+    ],
+    "ST_zero_x_Slope": [
+      {
+        "ST_zero_flag": "0.0 (zero spike)",
+        "Slope of ST": "1",
+        "ci_95_high": 0.207363,
+        "ci_95_low": 0.203968,
+        "n": 217801,
+        "presence_count": 44793,
+        "rate": 0.20566,
+        "small_sample_flag": false
+      },
+      {
+        "ST_zero_flag": "0.0 (zero spike)",
+        "Slope of ST": "2",
+        "ci_95_high": 0.484272,
+        "ci_95_low": 0.476425,
+        "n": 62282,
+        "presence_count": 29917,
+        "rate": 0.480347,
+        "small_sample_flag": false
+      },
+      {
+        "ST_zero_flag": "0.0 (zero spike)",
+        "Slope of ST": "3",
+        "ci_95_high": 0.511269,
+        "ci_95_low": 0.477346,
+        "n": 3334,
+        "presence_count": 1648,
+        "rate": 0.494301,
+        "small_sample_flag": false
+      },
+      {
+        "ST_zero_flag": ">0.0 (positive)",
+        "Slope of ST": "1",
+        "ci_95_high": 0.382771,
+        "ci_95_low": 0.376894,
+        "n": 104808,
+        "presence_count": 39809,
+        "rate": 0.379828,
+        "small_sample_flag": false
+      },
+      {
+        "ST_zero_flag": ">0.0 (positive)",
+        "Slope of ST": "2",
+        "ci_95_high": 0.772673,
+        "ci_95_low": 0.768654,
+        "n": 168129,
+        "presence_count": 129572,
+        "rate": 0.77067,
+        "small_sample_flag": false
+      },
+      {
+        "ST_zero_flag": ">0.0 (positive)",
+        "Slope of ST": "3",
+        "ci_95_high": 0.803157,
+        "ci_95_low": 0.787838,
+        "n": 10646,
+        "presence_count": 8470,
+        "rate": 0.795604,
+        "small_sample_flag": false
+      }
+    ],
+    "Thallium_x_Vessels": [
+      {
+        "Number of vessels fluro": "0.0",
+        "Thallium": "3.0",
+        "ci_95_high": 0.137656,
+        "ci_95_low": 0.135118,
+        "n": 281093,
+        "presence_count": 38336,
+        "rate": 0.136382,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "1.0",
+        "Thallium": "3.0",
+        "ci_95_high": 0.435024,
+        "ci_95_low": 0.42482,
+        "n": 36163,
+        "presence_count": 15547,
+        "rate": 0.429915,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "2.0",
+        "Thallium": "3.0",
+        "ci_95_high": 0.709593,
+        "ci_95_low": 0.693629,
+        "n": 12617,
+        "presence_count": 8853,
+        "rate": 0.701672,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "3.0",
+        "Thallium": "3.0",
+        "ci_95_high": 0.717729,
+        "ci_95_low": 0.692963,
+        "n": 5202,
+        "presence_count": 3670,
+        "rate": 0.705498,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "0.0",
+        "Thallium": "6.0",
+        "ci_95_high": 0.558826,
+        "ci_95_low": 0.533184,
+        "n": 5789,
+        "presence_count": 3161,
+        "rate": 0.546036,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "1.0",
+        "Thallium": "6.0",
+        "ci_95_high": 0.866197,
+        "ci_95_low": 0.836334,
+        "n": 2174,
+        "presence_count": 1852,
+        "rate": 0.851886,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "2.0",
+        "Thallium": "6.0",
+        "ci_95_high": 0.945942,
+        "ci_95_low": 0.919127,
+        "n": 1329,
+        "presence_count": 1241,
+        "rate": 0.933785,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "3.0",
+        "Thallium": "6.0",
+        "ci_95_high": 0.947408,
+        "ci_95_low": 0.904017,
+        "n": 547,
+        "presence_count": 508,
+        "rate": 0.928702,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "0.0",
+        "Thallium": "7.0",
+        "ci_95_high": 0.702929,
+        "ci_95_low": 0.69762,
+        "n": 114414,
+        "presence_count": 80122,
+        "rate": 0.700281,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "1.0",
+        "Thallium": "7.0",
+        "ci_95_high": 0.914213,
+        "ci_95_low": 0.909593,
+        "n": 57829,
+        "presence_count": 52736,
+        "rate": 0.91193,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "2.0",
+        "Thallium": "7.0",
+        "ci_95_high": 0.968136,
+        "ci_95_low": 0.964354,
+        "n": 35011,
+        "presence_count": 33831,
+        "rate": 0.966296,
+        "small_sample_flag": false
+      },
+      {
+        "Number of vessels fluro": "3.0",
+        "Thallium": "7.0",
+        "ci_95_high": 0.970367,
+        "ci_95_low": 0.964666,
+        "n": 14832,
+        "presence_count": 14352,
+        "rate": 0.967638,
+        "small_sample_flag": false
+      }
+    ]
+  },
+  "n_dev_rows": 567000,
+  "numeric_binned_target_rates": {
+    "Age_5yr": [
+      {
+        "Age_5yr": "(25, 35]",
+        "ci_95_high": 0.314569,
+        "ci_95_low": 0.29287,
+        "n": 6897,
+        "presence_count": 2094,
+        "rate": 0.30361,
+        "small_sample_flag": false
+      },
+      {
+        "Age_5yr": "(35, 40]",
+        "ci_95_high": 0.29517,
+        "ci_95_low": 0.279111,
+        "n": 12192,
+        "presence_count": 3500,
+        "rate": 0.287073,
+        "small_sample_flag": false
+      },
+      {
+        "Age_5yr": "(40, 45]",
+        "ci_95_high": 0.289026,
+        "ci_95_low": 0.283207,
+        "n": 92668,
+        "presence_count": 26513,
+        "rate": 0.286107,
+        "small_sample_flag": false
+      },
+      {
+        "Age_5yr": "(45, 50]",
+        "ci_95_high": 0.357409,
+        "ci_95_low": 0.34976,
+        "n": 60024,
+        "presence_count": 21223,
+        "rate": 0.353575,
+        "small_sample_flag": false
+      },
+      {
+        "Age_5yr": "(50, 55]",
+        "ci_95_high": 0.413358,
+        "ci_95_low": 0.407961,
+        "n": 127654,
+        "presence_count": 52422,
+        "rate": 0.410657,
+        "small_sample_flag": false
+      },
+      {
+        "Age_5yr": "(55, 60]",
+        "ci_95_high": 0.54406,
+        "ci_95_low": 0.538856,
+        "n": 140873,
+        "presence_count": 76277,
+        "rate": 0.541459,
+        "small_sample_flag": false
+      },
+      {
+        "Age_5yr": "(60, 65]",
+        "ci_95_high": 0.574555,
+        "ci_95_low": 0.567755,
+        "n": 81389,
+        "presence_count": 46486,
+        "rate": 0.571158,
+        "small_sample_flag": false
+      },
+      {
+        "Age_5yr": "(65, 70]",
+        "ci_95_high": 0.576405,
+        "ci_95_low": 0.566599,
+        "n": 39128,
+        "presence_count": 22362,
+        "rate": 0.571509,
+        "small_sample_flag": false
+      },
+      {
+        "Age_5yr": "(70, 80]",
+        "ci_95_high": 0.551998,
+        "ci_95_low": 0.527143,
+        "n": 6175,
+        "presence_count": 3332,
+        "rate": 0.539595,
+        "small_sample_flag": false
+      }
+    ],
+    "BP_bin": [
+      {
+        "BP_bin": "(93.999, 112.0]",
+        "ci_95_high": 0.449503,
+        "ci_95_low": 0.442542,
+        "n": 78344,
+        "presence_count": 34943,
+        "rate": 0.44602,
+        "small_sample_flag": false
+      },
+      {
+        "BP_bin": "(112.0, 120.0]",
+        "ci_95_high": 0.453626,
+        "ci_95_low": 0.447988,
+        "n": 119677,
+        "presence_count": 53951,
+        "rate": 0.450805,
+        "small_sample_flag": false
+      },
+      {
+        "BP_bin": "(120.0, 125.0]",
+        "ci_95_high": 0.466746,
+        "ci_95_low": 0.455204,
+        "n": 28657,
+        "presence_count": 13210,
+        "rate": 0.460969,
+        "small_sample_flag": false
+      },
+      {
+        "BP_bin": "(125.0, 130.0]",
+        "ci_95_high": 0.435293,
+        "ci_95_low": 0.4296,
+        "n": 116355,
+        "presence_count": 50317,
+        "rate": 0.432444,
+        "small_sample_flag": false
+      },
+      {
+        "BP_bin": "(130.0, 134.0]",
+        "ci_95_high": 0.464765,
+        "ci_95_low": 0.449136,
+        "n": 15606,
+        "presence_count": 7131,
+        "rate": 0.45694,
+        "small_sample_flag": false
+      },
+      {
+        "BP_bin": "(134.0, 140.0]",
+        "ci_95_high": 0.468511,
+        "ci_95_low": 0.462818,
+        "n": 117978,
+        "presence_count": 54938,
+        "rate": 0.465663,
+        "small_sample_flag": false
+      },
+      {
+        "BP_bin": "(140.0, 150.0]",
+        "ci_95_high": 0.451678,
+        "ci_95_low": 0.44315,
+        "n": 52234,
+        "presence_count": 23370,
+        "rate": 0.44741,
+        "small_sample_flag": false
+      },
+      {
+        "BP_bin": "(150.0, 200.0]",
+        "ci_95_high": 0.433529,
+        "ci_95_low": 0.423598,
+        "n": 38149,
+        "presence_count": 16349,
+        "rate": 0.428556,
+        "small_sample_flag": false
+      }
+    ],
+    "Chol_bin": [
+      {
+        "Chol_bin": "(125.999, 204.0]",
+        "ci_95_high": 0.366851,
+        "ci_95_low": 0.360097,
+        "n": 77919,
+        "presence_count": 28321,
+        "rate": 0.363467,
+        "small_sample_flag": false
+      },
+      {
+        "Chol_bin": "(204.0, 222.0]",
+        "ci_95_high": 0.430087,
+        "ci_95_low": 0.42242,
+        "n": 63925,
+        "presence_count": 27248,
+        "rate": 0.42625,
+        "small_sample_flag": false
+      },
+      {
+        "Chol_bin": "(222.0, 233.0]",
+        "ci_95_high": 0.41292,
+        "ci_95_low": 0.405742,
+        "n": 72099,
+        "presence_count": 29512,
+        "rate": 0.409326,
+        "small_sample_flag": false
+      },
+      {
+        "Chol_bin": "(233.0, 243.0]",
+        "ci_95_high": 0.431618,
+        "ci_95_low": 0.424457,
+        "n": 73347,
+        "presence_count": 31395,
+        "rate": 0.428034,
+        "small_sample_flag": false
+      },
+      {
+        "Chol_bin": "(243.0, 254.0]",
+        "ci_95_high": 0.469611,
+        "ci_95_low": 0.462489,
+        "n": 75387,
+        "presence_count": 35134,
+        "rate": 0.466049,
+        "small_sample_flag": false
+      },
+      {
+        "Chol_bin": "(254.0, 269.0]",
+        "ci_95_high": 0.498576,
+        "ci_95_low": 0.491638,
+        "n": 79803,
+        "presence_count": 39511,
+        "rate": 0.495107,
+        "small_sample_flag": false
+      },
+      {
+        "Chol_bin": "(269.0, 286.0]",
+        "ci_95_high": 0.524413,
+        "ci_95_low": 0.516202,
+        "n": 56872,
+        "presence_count": 29591,
+        "rate": 0.520309,
+        "small_sample_flag": false
+      },
+      {
+        "Chol_bin": "(286.0, 564.0]",
+        "ci_95_high": 0.498934,
+        "ci_95_low": 0.491399,
+        "n": 67648,
+        "presence_count": 33497,
+        "rate": 0.495166,
+        "small_sample_flag": false
+      }
+    ],
+    "MaxHR_bin": [
+      {
+        "MaxHR_bin": "(70.999, 126.0]",
+        "ci_95_high": 0.838425,
+        "ci_95_low": 0.833055,
+        "n": 73148,
+        "presence_count": 61134,
+        "rate": 0.835758,
+        "small_sample_flag": false
+      },
+      {
+        "MaxHR_bin": "(126.0, 142.0]",
+        "ci_95_high": 0.673479,
+        "ci_95_low": 0.666528,
+        "n": 70330,
+        "presence_count": 47122,
+        "rate": 0.670013,
+        "small_sample_flag": false
+      },
+      {
+        "MaxHR_bin": "(142.0, 150.0]",
+        "ci_95_high": 0.570721,
+        "ci_95_low": 0.563487,
+        "n": 72071,
+        "presence_count": 40872,
+        "rate": 0.567107,
+        "small_sample_flag": false
+      },
+      {
+        "MaxHR_bin": "(150.0, 157.0]",
+        "ci_95_high": 0.442118,
+        "ci_95_low": 0.434894,
+        "n": 72499,
+        "presence_count": 31791,
+        "rate": 0.438503,
+        "small_sample_flag": false
+      },
+      {
+        "MaxHR_bin": "(157.0, 162.0]",
+        "ci_95_high": 0.373099,
+        "ci_95_low": 0.36702,
+        "n": 96902,
+        "presence_count": 35859,
+        "rate": 0.370054,
+        "small_sample_flag": false
+      },
+      {
+        "MaxHR_bin": "(162.0, 166.0]",
+        "ci_95_high": 0.253295,
+        "ci_95_low": 0.244987,
+        "n": 41643,
+        "presence_count": 10374,
+        "rate": 0.249117,
+        "small_sample_flag": false
+      },
+      {
+        "MaxHR_bin": "(166.0, 173.0]",
+        "ci_95_high": 0.233937,
+        "ci_95_low": 0.228249,
+        "n": 84386,
+        "presence_count": 19500,
+        "rate": 0.231081,
+        "small_sample_flag": false
+      },
+      {
+        "MaxHR_bin": "(173.0, 202.0]",
+        "ci_95_high": 0.13775,
+        "ci_95_low": 0.132092,
+        "n": 56021,
+        "presence_count": 7557,
+        "rate": 0.134896,
+        "small_sample_flag": false
+      }
+    ],
+    "ST_bin": [
+      {
+        "ST_bin": "(-0.01, 0.0]",
+        "ci_95_high": 0.271056,
+        "ci_95_low": 0.267789,
+        "n": 283417,
+        "presence_count": 76358,
+        "rate": 0.269419,
+        "small_sample_flag": false
+      },
+      {
+        "ST_bin": "(0.0, 0.5]",
+        "ci_95_high": 0.350004,
+        "ci_95_low": 0.341042,
+        "n": 43255,
+        "presence_count": 14945,
+        "rate": 0.345509,
+        "small_sample_flag": false
+      },
+      {
+        "ST_bin": "(0.5, 1.0]",
+        "ci_95_high": 0.463789,
+        "ci_95_low": 0.456019,
+        "n": 63220,
+        "presence_count": 29075,
+        "rate": 0.459902,
+        "small_sample_flag": false
+      },
+      {
+        "ST_bin": "(1.0, 1.5]",
+        "ci_95_high": 0.682345,
+        "ci_95_low": 0.674957,
+        "n": 61384,
+        "presence_count": 41659,
+        "rate": 0.678662,
+        "small_sample_flag": false
+      },
+      {
+        "ST_bin": "(1.5, 2.0]",
+        "ci_95_high": 0.737189,
+        "ci_95_low": 0.730374,
+        "n": 64642,
+        "presence_count": 47434,
+        "rate": 0.733795,
+        "small_sample_flag": false
+      },
+      {
+        "ST_bin": "(2.0, 3.0]",
+        "ci_95_high": 0.872212,
+        "ci_95_low": 0.865298,
+        "n": 36637,
+        "presence_count": 31830,
+        "rate": 0.868794,
+        "small_sample_flag": false
+      },
+      {
+        "ST_bin": "(3.0, 7.0]",
+        "ci_95_high": 0.898521,
+        "ci_95_low": 0.888463,
+        "n": 14445,
+        "presence_count": 12908,
+        "rate": 0.893596,
+        "small_sample_flag": false
+      }
+    ],
+    "ST_zero_flag": [
+      {
+        "ST_zero_flag": "0.0 (zero spike)",
+        "ci_95_high": 0.271056,
+        "ci_95_low": 0.267789,
+        "n": 283417,
+        "presence_count": 76358,
+        "rate": 0.269419,
+        "small_sample_flag": false
+      },
+      {
+        "ST_zero_flag": ">0.0 (positive)",
+        "ci_95_high": 0.628935,
+        "ci_95_low": 0.625375,
+        "n": 283583,
+        "presence_count": 177851,
+        "rate": 0.627157,
+        "small_sample_flag": false
+      }
+    ]
+  },
+  "numeric_top10_exact_value_rates": {
+    "Age": [
+      {
+        "Age": "41.0",
+        "ci_95_high": 0.25913,
+        "ci_95_low": 0.247699,
+        "n": 22244,
+        "presence_count": 5636,
+        "rate": 0.253372,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "44.0",
+        "ci_95_high": 0.309972,
+        "ci_95_low": 0.298073,
+        "n": 22958,
+        "presence_count": 6979,
+        "rate": 0.30399,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "51.0",
+        "ci_95_high": 0.372436,
+        "ci_95_low": 0.362139,
+        "n": 33678,
+        "presence_count": 12369,
+        "rate": 0.367272,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "52.0",
+        "ci_95_high": 0.379359,
+        "ci_95_low": 0.36792,
+        "n": 27477,
+        "presence_count": 10266,
+        "rate": 0.373622,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "54.0",
+        "ci_95_high": 0.462392,
+        "ci_95_low": 0.452884,
+        "n": 42180,
+        "presence_count": 19303,
+        "rate": 0.457634,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "57.0",
+        "ci_95_high": 0.550114,
+        "ci_95_low": 0.538702,
+        "n": 29259,
+        "presence_count": 15929,
+        "rate": 0.544414,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "58.0",
+        "ci_95_high": 0.578333,
+        "ci_95_low": 0.56832,
+        "n": 37486,
+        "presence_count": 21492,
+        "rate": 0.573334,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "59.0",
+        "ci_95_high": 0.525419,
+        "ci_95_low": 0.513821,
+        "n": 28513,
+        "presence_count": 14816,
+        "rate": 0.519623,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "60.0",
+        "ci_95_high": 0.550081,
+        "ci_95_low": 0.538094,
+        "n": 26523,
+        "presence_count": 14431,
+        "rate": 0.544094,
+        "small_sample_flag": false
+      },
+      {
+        "Age": "62.0",
+        "ci_95_high": 0.566934,
+        "ci_95_low": 0.554186,
+        "n": 23287,
+        "presence_count": 13054,
+        "rate": 0.56057,
+        "small_sample_flag": false
+      }
+    ],
+    "BP": [
+      {
+        "BP": "110.0",
+        "ci_95_high": 0.45897,
+        "ci_95_low": 0.449014,
+        "n": 38424,
+        "presence_count": 17444,
+        "rate": 0.453987,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "112.0",
+        "ci_95_high": 0.409025,
+        "ci_95_low": 0.394306,
+        "n": 17040,
+        "presence_count": 6844,
+        "rate": 0.401643,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "120.0",
+        "ci_95_high": 0.455589,
+        "ci_95_low": 0.449563,
+        "n": 104838,
+        "presence_count": 47447,
+        "rate": 0.452574,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "125.0",
+        "ci_95_high": 0.46407,
+        "ci_95_low": 0.449698,
+        "n": 18458,
+        "presence_count": 8433,
+        "rate": 0.456875,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "128.0",
+        "ci_95_high": 0.444869,
+        "ci_95_low": 0.429854,
+        "n": 16767,
+        "presence_count": 7333,
+        "rate": 0.437347,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "130.0",
+        "ci_95_high": 0.433937,
+        "ci_95_low": 0.42766,
+        "n": 95637,
+        "presence_count": 41200,
+        "rate": 0.430796,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "138.0",
+        "ci_95_high": 0.390833,
+        "ci_95_low": 0.37607,
+        "n": 16663,
+        "presence_count": 6389,
+        "rate": 0.383424,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "140.0",
+        "ci_95_high": 0.48408,
+        "ci_95_low": 0.477542,
+        "n": 89709,
+        "presence_count": 43133,
+        "rate": 0.48081,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "150.0",
+        "ci_95_high": 0.441936,
+        "ci_95_low": 0.432201,
+        "n": 39889,
+        "presence_count": 17434,
+        "rate": 0.437063,
+        "small_sample_flag": false
+      },
+      {
+        "BP": "160.0",
+        "ci_95_high": 0.452891,
+        "ci_95_low": 0.43967,
+        "n": 21720,
+        "presence_count": 9693,
+        "rate": 0.446271,
+        "small_sample_flag": false
+      }
+    ],
+    "Cholesterol": [
+      {
+        "Cholesterol": "211.0",
+        "ci_95_high": 0.437794,
+        "ci_95_low": 0.422191,
+        "n": 15466,
+        "presence_count": 6650,
+        "rate": 0.429975,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "212.0",
+        "ci_95_high": 0.438997,
+        "ci_95_low": 0.422912,
+        "n": 14559,
+        "presence_count": 6274,
+        "rate": 0.430936,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "226.0",
+        "ci_95_high": 0.443481,
+        "ci_95_low": 0.428024,
+        "n": 15810,
+        "presence_count": 6889,
+        "rate": 0.435737,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "233.0",
+        "ci_95_high": 0.398748,
+        "ci_95_low": 0.383358,
+        "n": 15444,
+        "presence_count": 6039,
+        "rate": 0.391026,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "234.0",
+        "ci_95_high": 0.427665,
+        "ci_95_low": 0.415781,
+        "n": 26530,
+        "presence_count": 11188,
+        "rate": 0.421711,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "239.0",
+        "ci_95_high": 0.458453,
+        "ci_95_low": 0.442527,
+        "n": 14993,
+        "presence_count": 6754,
+        "rate": 0.450477,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "243.0",
+        "ci_95_high": 0.470201,
+        "ci_95_low": 0.454584,
+        "n": 15658,
+        "presence_count": 7240,
+        "rate": 0.462383,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "254.0",
+        "ci_95_high": 0.483236,
+        "ci_95_low": 0.469294,
+        "n": 19714,
+        "presence_count": 9389,
+        "rate": 0.476261,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "269.0",
+        "ci_95_high": 0.504056,
+        "ci_95_low": 0.490893,
+        "n": 22170,
+        "presence_count": 11029,
+        "rate": 0.497474,
+        "small_sample_flag": false
+      },
+      {
+        "Cholesterol": "282.0",
+        "ci_95_high": 0.547909,
+        "ci_95_low": 0.532142,
+        "n": 15349,
+        "presence_count": 8289,
+        "rate": 0.540035,
+        "small_sample_flag": false
+      }
+    ],
+    "Max HR": [
+      {
+        "Max HR": "125.0",
+        "ci_95_high": 0.783416,
+        "ci_95_low": 0.771106,
+        "n": 17550,
+        "presence_count": 13642,
+        "rate": 0.777322,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "132.0",
+        "ci_95_high": 0.737897,
+        "ci_95_low": 0.724829,
+        "n": 17674,
+        "presence_count": 12927,
+        "rate": 0.731413,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "142.0",
+        "ci_95_high": 0.612377,
+        "ci_95_low": 0.597378,
+        "n": 16320,
+        "presence_count": 9872,
+        "rate": 0.604902,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "150.0",
+        "ci_95_high": 0.527615,
+        "ci_95_low": 0.512009,
+        "n": 15744,
+        "presence_count": 8184,
+        "rate": 0.519817,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "152.0",
+        "ci_95_high": 0.47724,
+        "ci_95_low": 0.462049,
+        "n": 16583,
+        "presence_count": 7788,
+        "rate": 0.469638,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "160.0",
+        "ci_95_high": 0.51834,
+        "ci_95_low": 0.50642,
+        "n": 27015,
+        "presence_count": 13842,
+        "rate": 0.512382,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "162.0",
+        "ci_95_high": 0.267431,
+        "ci_95_low": 0.257951,
+        "n": 33107,
+        "presence_count": 8696,
+        "rate": 0.262663,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "163.0",
+        "ci_95_high": 0.208418,
+        "ci_95_low": 0.198453,
+        "n": 25070,
+        "presence_count": 5099,
+        "rate": 0.203391,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "172.0",
+        "ci_95_high": 0.172872,
+        "ci_95_low": 0.163344,
+        "n": 23665,
+        "presence_count": 3977,
+        "rate": 0.168054,
+        "small_sample_flag": false
+      },
+      {
+        "Max HR": "173.0",
+        "ci_95_high": 0.239858,
+        "ci_95_low": 0.226941,
+        "n": 16474,
+        "presence_count": 3844,
+        "rate": 0.233337,
+        "small_sample_flag": false
+      }
+    ],
+    "ST depression": [
+      {
+        "ST depression": "0.0",
+        "ci_95_high": 0.271056,
+        "ci_95_low": 0.267789,
+        "n": 283417,
+        "presence_count": 76358,
+        "rate": 0.269419,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "0.2",
+        "ci_95_high": 0.346519,
+        "ci_95_low": 0.33283,
+        "n": 18390,
+        "presence_count": 6246,
+        "rate": 0.339641,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "0.6",
+        "ci_95_high": 0.37959,
+        "ci_95_low": 0.365726,
+        "n": 18686,
+        "presence_count": 6963,
+        "rate": 0.372632,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "0.8",
+        "ci_95_high": 0.38336,
+        "ci_95_low": 0.367869,
+        "n": 15014,
+        "presence_count": 5639,
+        "rate": 0.375583,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "1.0",
+        "ci_95_high": 0.587975,
+        "ci_95_low": 0.575932,
+        "n": 25773,
+        "presence_count": 14999,
+        "rate": 0.581966,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "1.2",
+        "ci_95_high": 0.673539,
+        "ci_95_low": 0.662172,
+        "n": 26376,
+        "presence_count": 17616,
+        "rate": 0.66788,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "1.4",
+        "ci_95_high": 0.703735,
+        "ci_95_low": 0.69223,
+        "n": 24468,
+        "presence_count": 17079,
+        "rate": 0.698014,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "1.6",
+        "ci_95_high": 0.708095,
+        "ci_95_low": 0.696877,
+        "n": 25514,
+        "presence_count": 17924,
+        "rate": 0.702516,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "1.8",
+        "ci_95_high": 0.709313,
+        "ci_95_low": 0.696447,
+        "n": 19382,
+        "presence_count": 13624,
+        "rate": 0.70292,
+        "small_sample_flag": false
+      },
+      {
+        "ST depression": "2.0",
+        "ci_95_high": 0.839273,
+        "ci_95_low": 0.827487,
+        "n": 15354,
+        "presence_count": 12797,
+        "rate": 0.833464,
+        "small_sample_flag": false
+      }
+    ]
+  },
+  "peak_rss_mb": 399.52,
+  "run_id": "phase2_development_eda_001",
+  "runtime_sec": 4.536,
+  "split_checksum": "DBCF04AEF5036E21AF6466EA11FD2BDFB32F0FFA52666EF2A96D0E48B8D71F1A",
+  "started_at": "2026-12-17T16:42:45+00:00",
+  "status": "success",
+  "train_dataset_sha256": "B462C43A8DFE19A8A6966038F590D8E15A9ABED5FC9479F3AE5D99077B9855DC"
+}
